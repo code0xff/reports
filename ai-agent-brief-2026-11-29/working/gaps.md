@@ -1,0 +1,8 @@
+# Gaps
+
+- **Visa CLI identity update has one source.** Only TokenPost (two articles, same byline, Simon Yoon) has reported the Nov 22 update. Visa's own newsroom and developer blog carry nothing dated after the March 2026 Visa CLI launch; the Nov 22 announcement appears to have been made via a social post (Cuy Sheffield's), which this harness cannot read directly. Flagged `_(unverified — single source)_` in the draft.
+- **The $50K/week figure is secondhand.** It comes from a podcast interview (Stabledash's Neo show, Nov 24) as summarized by OneSafe, a company blog with its own commercial interest in the agent-payments space. This harness did not fetch or verify the interview transcript itself.
+- **No independent confirmation that the Visa CLI update is live for any user yet.** All reporting describes it as invitation-only/experimental; whether anyone outside Visa's pilot group has used it is unconfirmed.
+- **UCP proposal #1163 is a day-old proposal, not a decision.** Whether the UCP B2B Procurement Tech Council adopts any of it, and on what timeline, is unknown; this is the opening move of a design discussion, not a shipped feature.
+- **No X/LinkedIn material surfaced this window that wasn't already reachable through a publisher or GitHub.** Nothing to report as a gap under that heading this time.
+- **Card-network and PSP general news (Mastercard, Stripe, PayPal, Coinbase) produced nothing datable to Nov 26-29** despite a thorough search; the web lane's indexing lag plus a genuinely quiet few days on that front are the likely explanation, not a collection failure — feeds, web, and GitHub lanes were all reachable and returned results, just none in-window beyond what's cited here.

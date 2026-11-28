@@ -1,0 +1,6 @@
+# Uncertainties
+
+- **Whether splitting agent identity from the payment card is a durable design or a stopgap.** Visa's CLI still roots an agent's identity in its owner's personal card verification; it's unclear whether Visa intends this as the long-term shape of Trusted Agent Protocol identity or as a bridge until something like the Agent Directory stands alone.
+- **Whether the $50K/week figure means the protocols are early or going nowhere.** Six to eight months of flat volume, by Visa's own account, could read either as "still pre-launch for real usage" or as a sign that merchant and issuer adoption has stalled; this brief does not have enough data points across time to tell which.
+- **Whether x402's AI-authored PRs change how the Foundation reviews changes to settlement-critical code.** Both fixes carry disclosure notices ("AI disclosure: automated," "drafted with AI assistance") and both were merged after apparent human review, but this harness has no visibility into what that review process actually checked.
+- **Whether UCP's B2B Procurement working group will take up proposal #1163 as written.** The four-field design is the proposer's (Vroozi's) framing of the problem; other implementers may want different fields or a different trust model for the identifiers.
