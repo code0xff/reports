@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, developer tools, and agent payments — daily brief, 2026-12-01 — Deepsearch</title>
+<meta name="description" content="Google shipped certificate-based agent governance for GKE, AWS put agents inside documents with an internal agent-to-agent hand-off, and x402&#x27;s identity group opened a third, still-uncommented version of the same question — who did what, provably.">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-01/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-01">
+<meta property="og:description" content="Google shipped certificate-based agent governance for GKE, AWS put agents inside documents with an internal agent-to-agent hand-off, and x402&#x27;s identity group opened a third, still-uncommented version of the same question — who did what, provably.">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-01/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-01">
+<meta name="twitter:description" content="Google shipped certificate-based agent governance for GKE, AWS put agents inside documents with an internal agent-to-agent hand-off, and x402&#x27;s identity group opened a third, still-uncommented version of the same question — who did what, provably.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, developer tools, and agent payments — daily brief, 2026-12-01</h1>
+    <p class="subtitle">Google shipped certificate-based agent governance for GKE, AWS put agents inside documents with an internal agent-to-agent hand-off, and x402&#x27;s identity group opened a third, still-uncommented version of the same question — who did what, provably.</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-01</span>
+      <span><strong>Tags</strong> —</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-01.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>Google shipped the most concrete thing in this window: agent governance for GKE, in preview as of today, that identifies each agent with a SPIFFE certificate and authorizes it down to the individual MCP method — allow <code>get_order_status</code>, block <code>cancel_order</code>.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> AWS announced agents living inside Office-style documents, with one agent handing a task to another inside its own product suite.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup><sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup><sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> And in the x402 payment protocol's identity working group, a new issue asks a question neither of the other two has to answer yet: once an agent acts, what proves which specific request produced the result.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> None of the three talks to the others. All three spent the window on the same unresolved question: not whether an agent can act, but whether anyone can later tell which agent did, acting on whose authority, for which request.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This is the standing brief on AI agents, developer tooling, and agent payments: frameworks, the rails connecting agents to merchants (x402, AP2, ACP, UCP, MPP, L402, Trusted Agent Protocol and successors), the card networks' and PSPs' agentic-commerce products, and agent identity and authorization. It covers November 29 – December 1, 2026, checked against the fourteen briefs before it. The payment-protocol thread that filled the last three editions — x402, UCP, AP2, and ACP all closing versions of the same buyer-approval-to-charge gap — mostly went quiet: those four repositories' cited issues picked up more comments but no revisions substantive enough to report again. One exception opened in x402's identity group, covered below.</p>
+<h2>What moved</h2>
+<h3>A GKE agent gets a certificate before it gets a tool call</h3>
+<p>Google's existing agent-governance product, already available for Cloud Run and for agents running across clouds or on-prem, now covers GKE as of today, through a new "Agent Gateway."<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> Each agent carries a Kubernetes deployment label (<code>registry.gke.io/functional-type: "AGENT"</code>) and gets a short-lived SPIFFE certificate injected automatically; every call it makes runs over mTLS keyed to that identity. The policy layer reads the call itself, not just who is calling: a <code>GCPAuthzPolicy</code> resource can allow the MCP method <code>tools/call</code> for a tool named <code>get_order_status</code> while blocking the same method for <code>cancel_order</code>, and an egress policy can condition access on a tool's own metadata, such as whether it is tagged read-only. None of this reaches general availability today — ingress and egress are in preview, east-west traffic inside the cluster is in a narrower "gated preview," and Agent Sandbox support is "coming soon" — but it is a shipped mechanism with a preview date attached, described by the vendor's own post rather than a third party. <em>(vendor-stated)</em></p>
+<h3>AWS puts agents inside the document, and lets one hand a task to another</h3>
+<p>AWS announced Quick Docs, Sheets, and Slides: Office-style apps built, in AWS's words, "for people and agents to work together in the cloud from first draft to final version."<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> An agent can make a tracked edit or leave a comment; each change appears as a suggestion tied to its source rather than a silent overwrite, and a visible cursor shows where it is working.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> Quick Docs reaches preview in December, Sheets and Slides in January.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> The one detail that touches this brief's through-line: AWS's own example has Quick preparing a task brief and, with the user's approval, handing it to Kiro, its coding agent, which updates code while the user watches.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> That hand-off is real, but internal: two AWS-owned agents inside one product family. Nothing on AWS's page says whether a third party's agent could ever be the one on the receiving end.</p>
+<h3>x402's identity group opens a third version of the receipt-binding question</h3>
+<p>Three times in two weeks, x402's wg-identity has had to decide what a signed receipt actually proves. First it was whether a buyer agreed to a seller's terms before paying. Then it was distinguishing a mislabeled purchase from an unauthorized one. The newest issue, filed November 30 and still sitting untouched in "Needs Triage," asks a narrower question than either: a receipt can show the terms and that something was delivered, but nothing in the current Signed Offers &amp; Receipts extension ties it to one specific request, so a retried call under identical terms produces a receipt indistinguishable from the original.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> The proposal — freeze an attempt identity at the moment a component first sees the request, derived only from what arrived, resolved the same way whether the call settles or is refused — explicitly does not touch the existing extension; it would sit beside it. No comments, no reviewers weighing in yet, unlike #56 and #57 before it. The gap it targets is not hypothetical: an earlier academic read of x402, covered in this site's <a href="../five-attacks-on-x402/">Five Attacks on x402</a>, reported 248 grants from a single payment when a server released a resource without first recording payment identity atomically.</p>
+<h2>Why it matters</h2>
+<p>The common thread across a payment-protocol proposal, a product launch, and an infrastructure feature is where each one chose to spend its effort this window: pinning the doing to a who, a what, and a when after the fact, once the agent has already acted. Google answers that at the infrastructure layer, by certificate and method name. x402's working group is trying to answer it at the protocol layer, for a single request. AWS hasn't answered it yet — its cross-agent hand-off is a feature demo, not a spec, and nothing on its page says whether a third party's agent could ever be the one Quick hands work to. Put next to each other, the gap between "shipped, scoped, and preview-dated" (Google) and "announced, named, and internal-only" (AWS) is itself a reading of how far each company's governance thinking has gotten relative to its product.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>Whether x402 wg-identity #56 and #57 — revised twice already — pick up a
+<p>third revision that folds in #58's attempt-identity framing, the way #57 absorbed #56's terminology two weeks ago.</p></li>
+<li>The first comment on #58, and who makes it.</li>
+<li>Whether AWS publishes anything describing the Quick-to-Kiro hand-off as a
+<p>general mechanism rather than a one-off integration — an API, a spec, a name for the protocol between the two agents.</p></li>
+<li>GKE Agent Gateway reaching general availability, and whether its SPIFFE/
+<p>mTLS identity model gets reused for the cross-cloud and on-prem governance Google says already exists, or stays GKE-specific.</p></li>
+</ul>
+<h2>Limitations</h2>
+<p>This brief rests on five sources: one GitHub issue from x402's wg-identity, one AWS primary announcement, two news articles corroborating it, and one Google Cloud blog post. No card network or PSP newsroom published anything datable to this window; a broader search turned up only older material on Mastercard Agent Pay and Stripe's Agentic Commerce Suite. The "why it matters" reading — that identity and attribution, not capability, is where three unrelated organizations spent this window — is this brief's own synthesis; none of the three sources cites or responds to the others. Details are in <code>working/gaps.md</code> and <code>working/uncertainties.md</code>.</p>
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/">Govern AI agents on GKE: a deep dive into Gemini platform agent governance</a>. <span class="venue">Google Cloud Blog, 2026</span>. <span class="accessed">Accessed 2026-12-01.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">AWS Quick: AI for work</a>. <span class="venue">Amazon (About Amazon), 2026</span>. <span class="accessed">Accessed 2026-12-01.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/">Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</a>. <span class="venue">TechCrunch, 2026</span>. <span class="accessed">Accessed 2026-12-01.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides">Amazon launches AI office apps to challenge Microsoft and Google</a>. <span class="venue">The Verge, 2026</span>. <span class="accessed">Accessed 2026-12-01.</span></li>
+      <li id="ref-5"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/wg-identity/issues/58">Use Case or Problem Statement - Binding a signed receipt to the specific paid request that produced it (attempt identity)</a>. <span class="venue">x402 Foundation wg-identity (GitHub), 2026</span>. <span class="accessed">Accessed 2026-12-01.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-01. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
