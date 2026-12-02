@@ -1,0 +1,7 @@
+# Gaps
+
+- UCP's `next_step` proposal (#1179) is an issue, not a merged change. No maintainer has responded yet, so whether the spec adopts a prescriptive field — or leaves retry behavior advisory — is open.
+- The mppx credential-binding fixes (0.22.2–0.22.4) are read from changelog entries and commit messages only; no incident report or exploit writeup confirms whether the gap they close was ever exploited against a live Tempo deployment.
+- AP2 PR #410 ("docs: add two-verifier mandate settlement vs revocation reference") landed this window but its body is a one-line reference to issue #118, an old (pre-window) feature request about mandate-key distribution and revocation. It reads as a continuation of the revocation gap this standing brief already covered on 2026-12-02, not a new development, so it is omitted from "What moved" rather than double-counted. Worth checking again once the PR's actual diff is reviewable.
+- No card network or PSP newsroom (Visa, Mastercard, Stripe) published agent-commerce material datable to this window, confirmed by a targeted web search — consistent with the pattern noted in the 2026-12-02 brief.
+- x402 PR #4563 (measurement profile draft, from issue #4127) and PR #4541 (spend-controls documentation) both landed in the window but are documentation/process items without a behavior change; omitted from "What moved" as below the bar, noted here in case next week's maintainer response makes them substantive.

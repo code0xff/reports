@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, developer tools, and agent payments — daily brief, 2026-12-03 — Deepsearch</title>
+<meta name="description" content="What moved in agent frameworks, payment rails, and agent identity, Nov 30 – Dec 3, 2026">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-03/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-03">
+<meta property="og:description" content="What moved in agent frameworks, payment rails, and agent identity, Nov 30 – Dec 3, 2026">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-03/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-03">
+<meta name="twitter:description" content="What moved in agent frameworks, payment rails, and agent identity, Nov 30 – Dec 3, 2026">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, developer tools, and agent payments — daily brief, 2026-12-03</h1>
+    <p class="subtitle">What moved in agent frameworks, payment rails, and agent identity, Nov 30 – Dec 3, 2026</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-03</span>
+      <span><strong>Tags</strong> ai-agents, agent-payments, x402, ucp, mpp, openai-agents-sdk</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-03.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>The strongest item this window is a measurement, not an announcement: an implementer ran a controlled test and found that giving a payment agent a richer, structured error made no difference to its retry behavior — only a direct instruction did.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> UCP responded by proposing a spec field that states the instruction outright rather than leaving it inferred.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> In parallel, UCP closed two schema gaps of its own, one of them found by an automated audit that turned up eleven conformance failures.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup><sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> x402 and the MPP implementation mppx each closed a version of the same underlying bug this week, independently: a payment credential that should have been bound to one specific request could, in certain cases, be used against a different one.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup><sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup><sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> And OpenAI's Agents SDK had two discontinuous weeks in one: a disclosed tool-approval vulnerability fixed on December 1, then a prerelease two days later that makes a different agent loop entirely, Codex's, the SDK's default.<sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup><sup class="footnote-ref"><a href="#ref-8" id="cite-8">[8]</a></sup></p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This is the standing brief on AI agents, developer tooling, and agent payments: frameworks, the rails connecting agents to merchants (x402, AP2, ACP, UCP, MPP, L402, Trusted Agent Protocol and successors), the card networks' and PSPs' agentic-commerce products, and agent identity and authorization. It covers November 30 – December 3, 2026, checked against the fourteen briefs before it. A targeted search of Visa, Mastercard, and Stripe sources turned up nothing datable to this window — the same silence noted in the December 2 edition.</p>
+<h2>What moved</h2>
+<h3>An implementer measured what actually changes an agent's payment-retry behavior, and it wasn't the data</h3>
+<p>Most error-handling proposals argue from intuition: give the agent more information about what went wrong, and it will act better. A UCP contributor tested that intuition directly, running gpt-4o-mini at temperature 0 through a harness that varied only the error payload a failed <code>payment_failed</code> response carried.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> Giving the model a structured, machine-readable error (current charge state, which leg of a split payment failed, an explicit do-not-retry flag) changed almost nothing: success rate moved from 0.75 to 0.74 on the first run and from 0.68 to 0.69 across five, duplicate charges stayed at 50 versus 51, escalations held at 20 versus 20. The model never once called a tool to check the current state across any run, even when that state was sitting in the payload in front of it. Asked why, it said checking felt redundant when it already believed it knew the answer, and felt like a delay it couldn't afford. The field that did change the outcome was a mandatory instruction: "you MUST read the leg state before retrying," phrased as a direct order rather than information to reason over.</p>
+<p>UCP's response is a proposed <code>next_step</code> field for error responses, starting with <code>payment_failed</code>: a fixed, spec-defined action the client must take before trying again, written by the spec rather than by the business that happens to be returning the error.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> It's additive, so it breaks nothing that already works. It is also, if the measurement holds up beyond one model and one harness, a quiet concession that the error-handling model most payment specs assume (tell the agent what happened, trust it to act sensibly) may not be how agents actually behave under time pressure.</p>
+<h3>UCP also patched two conformance gaps, one caught only by writing a new test</h3>
+<p>Separately from the <code>next_step</code> debate, UCP merged two breaking schema changes this window. The first closes a validation hole: UCP's resource URLs used JSON Schema's <code>format: uri</code>, which accepts any scheme at all, including <code>file:</code>, <code>data:</code>, and <code>javascript:alert(1)</code>; the merged fix adds a shared HTTPS-only type and a CI check against new bare-URI usage.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> The second is more interesting for how it was found. A contributor wrote an automated test that walks every REST and OpenRPC response schema in UCP's service bindings and checks whether each one actually accepts a valid <code>ErrorResponse</code> — not whether the generated examples look right, but whether the authored contract does. Run against the existing bindings, it failed eleven times: catalog search, location lookup, and the Ask capability all required a success-shaped field even when a resource had never been created to fail on. All eleven are now fixed.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> Neither change touches payment logic directly, but both are the kind of structural debt that breaks a strict client in production long after everyone stopped looking at the original PR.</p>
+<h3>Two unrelated payment protocols closed the same bug class this week</h3>
+<p>x402 and mppx (the TypeScript MPP implementation) do not share code, governance, or, as far as either project's history shows, any awareness of the other's work this week. Both shipped a fix for the same underlying problem: a payment credential or requirement that should bind to one specific request, instead, was separable from it. x402's fix is a new spec rule, "Requirement Binding" — a resource server must check a client's stated payment requirements against what it itself actually offered before calling <code>/verify</code> or <code>/settle</code>, because a facilitator sitting in the middle has no way to tell a client's altered requirement from the server's genuine one.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> The PR's test vectors are concrete: an amount shaved by one unit, a <code>payTo</code> address the server never listed, and both tampered in a single payload all have to be rejected once the check is in place, and the author ran the first two live against a reference server on Base Sepolia to confirm it.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> mppx's fix is narrower but the same shape: three patch releases found and closed a path where a push-payment credential issued for one Tempo "charge" challenge, carrying that challenge's attribution memo, could be accepted against a different offer that never issued it. The client now refuses to push such a credential and falls back to a pull payment instead.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup><sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> Neither project cites the other, which is itself the point: binding a credential tightly enough that it cannot be replayed against a neighboring request turns out to be a gap two independently designed payment protocols both had to go find.</p>
+<h3>OpenAI's Agents SDK: a vulnerability disclosure, then a different runtime entirely</h3>
+<p>On December 1, OpenAI shipped a fix, credited to an outside researcher's disclosure, for a flaw in the Agents SDK's Python package: a tool call a user had already rejected could still execute later if the tool's default approval setting changed in the meantime, opening a gap between what a user approved and what the agent was actually permitted to do.<sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup> Two days later, the SDK's next prerelease changed something much larger. <code>v1.0.0-alpha.3</code> makes <code>from openai_agents import Agent, Runner</code> resolve by default to the Codex CLI's agent loop, the same engine behind OpenAI's coding assistant, rather than the SDK's own code, which now lives behind an explicit <code>openai_agents.classic</code> import.<sup class="footnote-ref"><a href="#ref-8" id="cite-8">[8]</a></sup> It's a GitHub-only prerelease, not yet on PyPI, and the two changes are unrelated beyond landing in the same week. But together they describe an SDK doing two different kinds of work at once: tightening the authorization model underneath its current architecture while building the replacement for that architecture a few releases away.</p>
+<h2>Why it matters</h2>
+<p>The December 2 brief in this series read its four items as a shift from "can an agent act or pay at all" to "now that it can, what constrains it." This window's items sit on the same side of that line, but narrower: each is about making sure a specific piece of binding actually holds — a credential to its request, a URL to its scheme, an error's instruction to the model's real behavior under time pressure. The UCP measurement is the sharpest version of that. It suggests the binding that matters most sits between an error message and what the model reading it will actually do, and that gap closes only when the spec stops describing the situation and starts issuing an order.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>A UCP maintainer response to #1179: whether <code>next_step</code> ships as proposed, or the thread decides a single implementer's harness isn't evidence enough to add a new mandatory-action field to the spec.</li>
+<li>Whether the x402 Requirement Binding PR settles its placement question, §10.3 versus folding into §5.2.2, before or after it is merged.</li>
+<li>A live exploit of the credential-binding gap mppx closed, versus one only ever caught in review.</li>
+<li>Whether <code>openai_agents.classic</code> remains a real, supported path once v1.0.0 ships, or whether the Codex-backed runtime becomes the only one.</li>
+</ul>
+<h2>Limitations</h2>
+<p>This brief rests on eight sources, all primary: five from Universal-Commerce-Protocol/ucp and x402-foundation/x402 GitHub issues and pull requests, two from wevm/mppx release notes, and two from openai/openai-agents-python release notes. Three of the four "What moved" items (the <code>next_step</code> proposal, the Requirement Binding PR, and the UCP schema fixes) are open or recently merged changes without independent commentary beyond their own repositories — there is no trade-press or third-party confirmation for any of them, so every claim about their significance is this brief's own reading of primary-source text. The UCP behavioral study is a single implementer's measurement against one model and has not been independently replicated. <em>(unverified — single source)</em> Details are in <code>working/gaps.md</code> and <code>working/uncertainties.md</code>.</p>
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://github.com/Universal-Commerce-Protocol/ucp/issues/1179">[Proposal]: Prescriptive next_step on payment_failed errors</a>. <span class="venue">GitHub — Universal-Commerce-Protocol/ucp, 2026</span>. <span class="accessed">Accessed 2026-12-03.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://github.com/Universal-Commerce-Protocol/ucp/pull/1176">feat(schema)!: require HTTPS for resource URLs</a>. <span class="venue">GitHub — Universal-Commerce-Protocol/ucp, 2026</span>. <span class="accessed">Accessed 2026-12-03.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://github.com/Universal-Commerce-Protocol/ucp/pull/1177">feat!: fixes service bindings that reject valid UCP errors</a>. <span class="venue">GitHub — Universal-Commerce-Protocol/ucp, 2026</span>. <span class="accessed">Accessed 2026-12-03.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/pull/4559">docs(spec): require resource servers to bind accepted to their own requirements</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">Accessed 2026-12-03.</span></li>
+      <li id="ref-5"><span class="authors">—</span>. <a href="https://github.com/wevm/mppx/releases/tag/mppx@0.22.4">mppx@0.22.4</a>. <span class="venue">GitHub — wevm/mppx, 2026</span>. <span class="accessed">Accessed 2026-12-03.</span></li>
+      <li id="ref-6"><span class="authors">—</span>. <a href="https://github.com/wevm/mppx/releases/tag/mppx@0.22.2">mppx@0.22.2</a>. <span class="venue">GitHub — wevm/mppx, 2026</span>. <span class="accessed">Accessed 2026-12-03.</span></li>
+      <li id="ref-7"><span class="authors">—</span>. <a href="https://github.com/openai/openai-agents-python/releases/tag/v0.26.2">openai-agents-python v0.26.2</a>. <span class="venue">GitHub — openai/openai-agents-python, 2026</span>. <span class="accessed">Accessed 2026-12-03.</span></li>
+      <li id="ref-8"><span class="authors">—</span>. <a href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3">OpenAI Agents SDK v1.0.0-alpha.3</a>. <span class="venue">GitHub — openai/openai-agents-python, 2026</span>. <span class="accessed">Accessed 2026-12-03.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-03. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
