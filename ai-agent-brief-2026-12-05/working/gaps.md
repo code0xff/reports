@@ -1,0 +1,7 @@
+# Gaps
+
+- No independent trade-press coverage of the UCP Incubator proposal exists yet — it is three hours old relative to this brief's gather window and has drawn no public Tech Council or Governing Council comment. Whether it survives review at all is unknown.
+- Visa, Mastercard, and Stripe's own newsrooms produced nothing datable to this window (Dec 2–5), continuing the silence the Dec 2–4 editions already noted. This is now a four-day gap on card-network-originated news specifically.
+- The Verge published a Black Friday/Cyber Monday agentic-shopping test (theverge.com/report/1049633) that looked relevant to this beat, but the fetch tool refused every attempt to read www.theverge.com during this run (a permanent refusal, not a transient error). Per PROTOCOL.md's data-only rule, a page this brief could not actually read cannot be cited, so the piece is noted here rather than used.
+- The Google Cloud/Neo4j efficiency figures (70% token reduction, up to 4x inference cost cut) and the linked arXiv study's hallucination/task-success claims are vendor- and partner-stated with no published methodology; this brief did not independently verify either.
+- X and LinkedIn carried visible discussion of agent-payment infrastructure this week (per search snippets referencing LinkedIn posts on "the battle for how AI agents pay"), but neither platform is readable directly, and no company blog post surfaced in the feeds lane that would let this brief cite the underlying claim as a primary source.
