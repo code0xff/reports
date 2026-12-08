@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, developer tools, and agent payments — daily brief, 2026-12-09 — Deepsearch</title>
+<meta name="description" content="Three live bugs in x402, three patches in mppx, and Google&#x27;s answer to who an agent is calling">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-09/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-09">
+<meta property="og:description" content="Three live bugs in x402, three patches in mppx, and Google&#x27;s answer to who an agent is calling">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-09/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-09">
+<meta name="twitter:description" content="Three live bugs in x402, three patches in mppx, and Google&#x27;s answer to who an agent is calling">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, developer tools, and agent payments — daily brief, 2026-12-09</h1>
+    <p class="subtitle">Three live bugs in x402, three patches in mppx, and Google&#x27;s answer to who an agent is calling</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-09</span>
+      <span><strong>Tags</strong> —</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-09.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>Nothing new shipped on this beat in the last three days; what moved instead was a round of fixes to things already shipped. Three separate bugs surfaced against x402 this week, one of them already caught paying a seller whose address can't receive the funds.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup><sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup><sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> Wevm's mppx client took three patches in a single day closing gaps that would have let a replayed credential, a retired signing key, or an unbudgeted withdrawal fee slip past the client's own spending limits.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup><sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup><sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> And Google Cloud published the identity side of the same problem one layer up: not whether an agent can pay, but whether the thing calling it is who it claims to be.<sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup></p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This is the standing brief on AI agents, developer tooling, and agent payments: frameworks, the rails connecting agents to merchants (x402, AP2, ACP, UCP, MPP, L402, Trusted Agent Protocol and successors), the card networks' and PSPs' agentic-commerce products, and agent identity and authorization. It covers December 6–9, 2026, checked against the fourteen briefs before it. Visa, Mastercard, Stripe, and PayPal again produced nothing datable to this window — the seventh time in the last eight briefs.</p>
+<h2>What moved</h2>
+<h3>A client happily signed a payment to an address that can't receive it</h3>
+<p>On December 4, a security researcher found two live sellers in Coinbase's CDP Bazaar whose 402 response advertised <code>payTo = 0x0000...0000</code>, the Ethereum zero address, on Base mainnet.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> The default <code>@x402/fetch</code> client signs that requirement anyway: its spend controls already reject an unknown asset or an amount over $1, but nobody had taught them to reject a destination that cannot hold the money. With USDC the transfer then reverts, so the agent gets a signing success followed by a settlement failure, after it already committed to the payment. <em>(unverified — single source, not independently confirmed with CDP Bazaar)</em></p>
+<pre class="mermaid">sequenceDiagram
+    participant Client as x402 client (default spend controls)
+    participant Seller as Seller (CDP Bazaar listing)
+    participant USDC as USDC contract
+    Seller-&gt;&gt;Client: 402 requirement, payTo = 0x000...000
+    Client-&gt;&gt;Client: checks asset + amount only — payTo unchecked
+    Client-&gt;&gt;USDC: sign + submit EIP-3009 authorization
+    USDC--xClient: transfer to zero address reverts</pre>
+<p><em>What the client checks today versus what it doesn't: asset and amount pass the filter, destination doesn't.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup></em></p>
+<p>The fix on the table is one line: reject any EVM requirement whose <code>payTo</code> is the zero address, the same way an unknown asset is filtered today. The issue's author offered to send the PR.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> No maintainer has responded yet.</p>
+<p>The same week turned up two narrower bugs. <code>@x402/express</code> was leaking an internal <code>Settlement-Overrides</code> control header to the client whenever a protected route handler threw after setting the header — every sibling adapter (hono, fastify) already strips it on that path, express didn't.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> And an AVM (Algorand) verifier was rejecting correctly signed payments from accounts using Algorand's new post-quantum Falcon-1024 signature, because its decoder silently drops the signature field it doesn't recognize; when the reporter patched just the signature check, the public TestNet facilitator verified and settled the payment without any other change.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> Both are decoder and header-hygiene bugs rather than design flaws, and both come with a working one-line fix in the issue itself.</p>
+<h3>mppx closes three ways to move money it shouldn't</h3>
+<p>Wevm shipped three mppx patches on December 8, each closing a distinct way the client could pay more, or pay twice, than its own limits allow.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup><sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> One stopped a credential signed by a root key from reusing an active subscription after an account upgrade had retired that key — the client now checks the signer's config commitment and rejects the credential if it's stale.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> Another made the client treat an idempotently-replayed Stripe PaymentIntent as a hard stop (<code>CredentialReplayedError</code>) instead of paying the replacement challenge it was offered.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> A third folded Zone withdrawal fees into the client's own spending-limit checks, so a fee increase can no longer push a withdrawal over what the client authorized.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> A fourth, shipped the day before, is smaller: Stripe charge challenges now carry a <code>livemode</code> flag, and the client refuses a challenge written for the other mode before it creates a payment token.<sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup></p>
+<p>None of the four has a public incident behind it — they read as hardening found in review or testing, not exploits caught in the wild. Stacked against this week's x402 bugs, though, the shape is the same: a payment client's job is now substantially "don't let the server-side counterparty's mistake, or a replay, become the client's problem," and that job keeps growing by one case at a time.</p>
+<h3>Google answers a narrower question: who is this call from?</h3>
+<p>Google Cloud published a reference architecture for securing machine-to-machine calls into Gemini Enterprise agents. It sits underneath every other item this week: before a client can misbehave on payment, something has to establish what it's allowed to call at all.<sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup> The design has two IAM layers: platform-level access granted once, and per-agent access granted directly on an individual agent's own IAM policy. Both are reached through three keyless patterns: a caller's direct Google identity, Workload Identity Federation against an external OIDC or AWS credential, or WIF combined with service-account impersonation.<sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup> <em>(vendor-stated)</em> The explicit target is removing static API keys as the credential for agent-to-agent calls. That's the same failure mode x402's spend-control bug shows on the payment side: a credential or address that looks valid on inspection but shouldn't be trusted by default.</p>
+<h2>Why it matters</h2>
+<p>Every item this window is a patch, not an announcement: three live bugs against x402, four patches to mppx, and a reference architecture Google calls best practice rather than a new API. That's a different texture from the last two briefs' standards pledges and cross-filed proposals. It also says something about where these rails actually are: mature enough that the interesting news is what breaks when real sellers, real signers, and real retried requests hit them. The zero-address bug is the sharpest data point of the week for that reason: it's a demonstrated live gap, caught against two real sellers, before any client shipped a fix.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>Does <code>@x402/fetch</code> merge the zero-address rejection as a default, or as an opt-in nobody turns on?</li>
+<li>Other AVM facilitators may or may not share the Falcon-signature decoding gap; nothing here establishes which.</li>
+<li>mppx's four December patches: routine hardening, or the tail end of an incident that surfaces later.</li>
+</ul>
+<h2>Limitations</h2>
+<p>All six primary sources this window are GitHub issues or release notes — self-reported by the finder or the maintainer, with no independent outlet covering any of them yet. The zero-address claim in particular rests on one researcher's account of contacting two sellers privately; this brief could not independently verify that CDP Bazaar served those responses. None of the three x402 issues shows a maintainer response as of this writing, so "filed" is the right word, not "fixed." Visa, Mastercard, Stripe, and PayPal produced no dateable news this window. DoorDash and Instinct announced an agent-led delivery integration on December 7, but it names no payment protocol or settlement mechanism, so it was scouted and left out as adjacent rather than on-beat.</p>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
+(function(){
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('pre.mermaid'));
+  if(!nodes.length) return;
+  nodes.forEach(function(n){
+    n.dataset.src = n.textContent;
+    n.style.visibility = 'hidden';
+  });
+  function effective(){
+    var t = document.documentElement.dataset.theme;
+    if(t === 'dark' || t === 'light') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function draw(){
+    mermaid.initialize({startOnLoad:false, securityLevel:'strict',
+      theme: effective() === 'dark' ? 'dark' : 'neutral',
+      themeVariables:{fontSize:'15px'},
+      fontFamily:'"Noto Sans", "Noto Sans KR", system-ui, sans-serif'});
+    nodes.forEach(function(n){
+      n.removeAttribute('data-processed');
+      n.textContent = n.dataset.src;
+    });
+    mermaid.run({nodes:nodes}).then(function(){
+      nodes.forEach(function(n){ n.style.visibility = 'visible'; });
+    });
+  }
+  draw();
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(btn) btn.addEventListener('click', function(){ setTimeout(draw, 0); });
+})();
+</script>
+
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4618">[Feature]: client spend controls: reject requirements with payTo = 0x000...000 by default</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">Accessed 2026-12-09.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4613">[Bug]: @x402/express leaks Settlement-Overrides header when a protected handler throws</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">Accessed 2026-12-09.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4623">AVM exact: payments signed with Algorand&#x27;s native Falcon signature (pqsig) are rejected as &quot;not signed&quot;</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">Accessed 2026-12-09.</span></li>
+      <li id="ref-4"><span class="authors">wevm</span>. <a href="https://github.com/wevm/mppx/releases/tag/mppx@0.22.9">mppx@0.22.9</a>. <span class="venue">GitHub — wevm/mppx, 2026</span>. <span class="accessed">Accessed 2026-12-09.</span></li>
+      <li id="ref-5"><span class="authors">wevm</span>. <a href="https://github.com/wevm/mppx/releases/tag/mppx@0.22.10">mppx@0.22.10</a>. <span class="venue">GitHub — wevm/mppx, 2026</span>. <span class="accessed">Accessed 2026-12-09.</span></li>
+      <li id="ref-6"><span class="authors">wevm</span>. <a href="https://github.com/wevm/mppx/releases/tag/mppx@0.22.8">mppx@0.22.8</a>. <span class="venue">GitHub — wevm/mppx, 2026</span>. <span class="accessed">Accessed 2026-12-09.</span></li>
+      <li id="ref-7"><span class="authors">Madhav Sood, Neeraj Agrawal</span>. <a href="https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/">Securing machine-to-machine access to Gemini Enterprise agents</a>. <span class="venue">Google Developers Blog, 2026</span>. <span class="accessed">Accessed 2026-12-09.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-09. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
