@@ -1,0 +1,6 @@
+# Gaps — AI agent brief, 2026-12-11
+
+- No independent (non-x402, non-Stripe, non-Google) coverage of any of today's four items turned up in the web or feeds lanes within the 72h window — each item rests on the vendor's or project's own artefact (blog post, PR, issue thread). This is normal for same-day protocol-engineering and vendor-product news, but it means today's brief is single-source-per-item by construction; see `uncertainties.md`.
+- The TS and Go fixes for the two batch-settlement flaws (watermark pinning, delegated-caller auth) were not visible on the issue pages at fetch time — only the Python side (fixed in PR #4519 itself) is confirmed closed. Whether/when the other two languages ship a fix is unresolved; worth checking in a follow-up brief.
+- Visa/Mastercard/PSP card-network agent-commerce products, AP2, ACP, and UCP had no activity inside the 72-hour window that cleared the novelty and substance bar (UCP's #1223 proposal and ACP's/AP2's recent issues were either outside the window or too minor to carry a "what moved" item on their own). Their absence here reflects a quiet 72 hours on those specific repos, not that the lanes were unreachable.
+- X/LinkedIn: no company announcement on this beat was traced back through those channels today; nothing to report as indirect coverage.

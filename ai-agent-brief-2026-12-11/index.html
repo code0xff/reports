@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, developer tools, and agent payments — daily brief, 2026-12-11 — Deepsearch</title>
+<meta name="description" content="Stripe&#x27;s push into Claude Duet, an x402 double-charge finding, and two Google agent-tooling releases">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-11/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-11">
+<meta property="og:description" content="Stripe&#x27;s push into Claude Duet, an x402 double-charge finding, and two Google agent-tooling releases">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-11/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-11">
+<meta name="twitter:description" content="Stripe&#x27;s push into Claude Duet, an x402 double-charge finding, and two Google agent-tooling releases">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, developer tools, and agent payments — daily brief, 2026-12-11</h1>
+    <p class="subtitle">Stripe&#x27;s push into Claude Duet, an x402 double-charge finding, and two Google agent-tooling releases</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-11</span>
+      <span><strong>Tags</strong> ai-agents, agent-payments, x402, stripe, google-adk</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-11.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>Stripe spent 2026-12-10 arguing, with its own product and its own data, that agent commerce is already a real business: three new products inside Claude Duet, and a cohort analysis showing its top AI customers growing payment volume at seventeen times the rate of the rest of its book. The same week, a routine security review of an x402 pull request found that two of the protocol's three reference SDKs can double-charge a payer under concurrent settlement, and that the Python implementation shipped a delegated-refund flag with no caller authentication behind it. Google, separately, pushed agent tooling in two directions: a new control plane for running agent sandboxes unchanged from a laptop to a Kubernetes cluster, and a 2.0 release that brings deterministic, graph-based multi-agent orchestration to Kotlin and the JVM.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This brief covers 2026-12-08 through 2026-12-11, the fourteenth-plus edition of a standing watch on agent frameworks and tooling, agent-to-agent and agent-to-merchant payment protocols (x402, AP2, ACP, UCP, MPP, L402, and related work), and agent identity and authorization. AP2, ACP, and UCP's own repositories were quiet enough this window that nothing from them clears the bar for a "what moved" item on its own; see Gaps. Background on x402, AP2, and UCP's architecture is in the site's longer reports (<a href="../x402-protocol/">x402 protocol</a>, <a href="../google-ap2-protocol/">Google's AP2 protocol</a>, <a href="../google-ucp-agent-payments/">Google's UCP for agent payments</a>), which this brief does not re-explain.</p>
+<h2>What moved</h2>
+<p><strong>Stripe widens what Claude Duet can do with money.</strong> Three Stripe products reached preview inside Anthropic's Claude Duet on 2026-12-10: Provisioning, which lets the agent find, pay for, and set up accounts at third-party software services starting with Vercel, Supabase, Neon, and Squarespace; Atlas, which can start incorporating a US C corporation or LLC; and Treasury, which handles business banking, payouts, and card spend from inside the agent, through a Fifth Third Bank-chartered account. <em>(vendor-stated)</em><sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> Paid actions require user approval and support per-provider spending limits, so the system is gated rather than autonomous — the same shape AP2's mandate model and ACP's delegate-payment flow both use to keep a human's sign-off in the loop, not a Stripe-specific safeguard.</p>
+<p><strong>Stripe's own numbers back up the "agent commerce is real" claim, with caveats.</strong> A same-day Stripe data post put median year-over-year payment-volume growth for its 100 fastest-growing AI customers at 378% in Q3 2026, against 22% for a broader cohort of more than 3,500 AI companies on the platform; nearly every company in the top 100 doubled volume year over year, and more than 80% tripled it. OpenRouter alone processed roughly 250 trillion tokens in the last full week of November, about 46 times its volume in the first week of December 2025. <em>(vendor-stated)</em><sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> The figures come entirely from Stripe's own processing book — companies that chose Stripe, not a market census — so they say AI commerce is growing fast among Stripe's customers, which is a narrower claim than AI commerce growing fast everywhere.</p>
+<p><strong>x402's own review process caught a double-charge bug across two of its three SDKs.</strong> Pull request #4519, merged 2026-12-10, added Python support for facilitator-managed voucher custody in x402's EVM batch-settlement path.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> Its review thread surfaced two problems that the merge itself did not fix: in the TypeScript and Go SDKs, a voucher's settlement step can raise the cumulative charged amount without checking it against the prior verification step's watermark, so a repeated or concurrently-retried settle can charge twice before either fix lands.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> Separately, Python's facilitator config exposes a <code>delegated_refund</code> flag with no caller-identity check behind it at all — Go and TypeScript both bind delegated refunds to a verified caller identity; Python currently does not, which one reviewer called a security gap.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> Both issues were filed and are still open as of this brief; Python's own watermark bug was fixed in the same PR that introduced the finding. This followed, by one day, an automated job that had already caught the three SDKs drifting after a separate merge.<sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> Two independent SDK-parity failures in consecutive days is a process signal worth tracking, not a pattern yet. <em>(unverified — single source)</em></p>
+<p><strong>Google shipped a control plane for taking an agent sandbox from a laptop to a cluster unchanged.</strong> AX (Agent Executor), released as a developer preview at v0.4 on 2026-12-10, lets a developer declare an agent task's sandbox, environment, network rules, and resource limits once, as YAML manifests, and run the identical manifest on a local <code>kind</code> cluster or on GKE through a <code>kubectl</code>-like CLI. <em>(vendor-stated)</em><sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup> The post frames the problem plainly: moving a working agent from a laptop to a cluster today usually means rebuilding its sandbox, files, network rules, credentials, and machine sizing from scratch. AX does not reference ADK or A2A, so whether it folds into that family or stays a separate layer is not yet stated.</p>
+<p><strong>ADK reaches Kotlin's production-orchestration tier.</strong> ADK for Kotlin 2.0, released 2026-12-09, adds a graph-based workflow DSL (<code>workflow { }</code>, typed nodes, classifier and join nodes, a <code>requestInput</code> step for human review), bringing the same deterministic-orchestration model already in ADK Python to coroutines on the JVM, plus Claude, OpenAI, and Spring AI model modules and an MCP toolset. <em>(vendor-stated)</em><sup class="footnote-ref"><a href="#ref-8" id="cite-8">[8]</a></sup> The release also confirms that ML Kit's GenAI agentic APIs on Android already build on ADK Kotlin internally, so this is less a new framework than a hardening of one Android and backend developers already depend on.</p>
+<h2>Why it matters</h2>
+<p>Put Stripe's day next to x402's: a payment-service provider is shipping agent-native products and publishing growth numbers in the quadruple digits, while one of the open payment protocols those products could eventually sit on top of is still finding double-charge bugs in code that had already merged. Neither fact cancels the other. The commercial case for agents paying for things is compounding on real usage data; the standards layer underneath payment rails like x402 is still doing the unglamorous work of making three language implementations agree with each other. A protocol with this kind of SDK drift is not unsafe by design — the review process caught both bugs before a broad release — but it is a reminder that "x402 support" in a product announcement does not yet guarantee identical correctness guarantees across every language a developer might pick.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>How long the TypeScript and Go fixes for the watermark and delegated-refund gaps take to land after Python's — a growing gap would mean the SDKs are drifting apart.</li>
+<li>Whether Stripe's Claude Duet products (Provisioning, Atlas, Treasury) move from preview to general availability, and whether competing agent platforms (ChatGPT, Gemini) announce comparable PSP integrations in response.</li>
+<li>Whether AX gets folded into ADK/A2A branding or stays a standalone Kubernetes layer — the former would signal Google consolidating its agent-infra stack, the latter that it sees sandboxing as a separable concern.</li>
+</ul>
+<h2>Limitations</h2>
+<p>Every item in this brief rests on a single primary source — the vendor's own blog post or the project's own GitHub thread — because no independent press coverage of any of the four stories had appeared within the 72-hour window. That is ordinary for same-day protocol engineering and vendor product news, but it means today's "what moved" should be read as a record of what each party said happened, not as independently confirmed fact. Details are in <code>working/gaps.md</code> and <code>working/uncertainties.md</code>.</p>
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet">Launch and grow your business faster with Stripe in Claude Duet</a>. <span class="venue">Stripe, 2026</span>. <span class="accessed">Accessed 2026-12-11.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data">Inside the 100 fastest-growing AI companies on Stripe: Insights from our data</a>. <span class="venue">Stripe, 2026</span>. <span class="accessed">Accessed 2026-12-11.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/pull/4519">feat(python): facilitator-managed voucher custody for EVM batch-settlement</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">Accessed 2026-12-11.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4663">TS/Go: voucher BeforeSettle omits verify watermark (expectedCharged) (from #4519 review)</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">Accessed 2026-12-11.</span></li>
+      <li id="ref-5"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4661">Python SDK: missing delegated caller auth in EVM batch-settlement facilitator</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">Accessed 2026-12-11.</span></li>
+      <li id="ref-6"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4643">SDK drift detected 2026-12-09</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">Accessed 2026-12-11.</span></li>
+      <li id="ref-7"><span class="authors">—</span>. <a href="https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/">Declare AI agent workloads once and run them from your laptop to Kubernetes with AX</a>. <span class="venue">Google Developers Blog, 2026</span>. <span class="accessed">Accessed 2026-12-11.</span></li>
+      <li id="ref-8"><span class="authors">—</span>. <a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/">Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</a>. <span class="venue">Google Developers Blog, 2026</span>. <span class="accessed">Accessed 2026-12-11.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-11. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

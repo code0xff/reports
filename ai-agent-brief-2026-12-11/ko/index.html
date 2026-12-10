@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 에이전트·개발자 도구·에이전트 결제 — 데일리 브리프, 2026-12-11 — Deepsearch</title>
+<meta name="description" content="Claude Duet에 파고든 Stripe, x402의 이중 결제 취약점, 구글의 에이전트 도구 두 건">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-11/ko/">
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="alternate" hreflang="ko" href="./index.html">
+<link rel="alternate" hreflang="x-default" href="../index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI 에이전트·개발자 도구·에이전트 결제 — 데일리 브리프, 2026-12-11">
+<meta property="og:description" content="Claude Duet에 파고든 Stripe, x402의 이중 결제 취약점, 구글의 에이전트 도구 두 건">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-11/ko/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI 에이전트·개발자 도구·에이전트 결제 — 데일리 브리프, 2026-12-11">
+<meta name="twitter:description" content="Claude Duet에 파고든 Stripe, x402의 이중 결제 취약점, 구글의 에이전트 도구 두 건">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../../ko/index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="../index.html" hreflang="en">English</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="GitHub에서 Deepsearch 보기" title="GitHub에서 Deepsearch 보기">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="테마 전환" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../../ko/index.html">← 리포트 목록</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch 리포트</div>
+    <h1>AI 에이전트·개발자 도구·에이전트 결제 — 데일리 브리프, 2026-12-11</h1>
+    <p class="subtitle">Claude Duet에 파고든 Stripe, x402의 이중 결제 취약점, 구글의 에이전트 도구 두 건</p>
+    <div class="meta">
+      <span><strong>발행일</strong> 2026-12-11</span>
+      <span><strong>태그</strong> ai-agents, agent-payments, x402, stripe, google-adk</span>
+      <span><strong>상태</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-11.html">HTML 다운로드</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>초록</h2>
+    <p>12월 10일 하루 동안 Stripe는 제품과 데이터로 동시에 같은 주장을 폈다. 에이전트 상거래가 이미 실제 사업이 되었다는 것이다. Claude Duet 안에 신규 결제 제품 세 개를 들여놓았고, 자사 코호트 분석으로는 상위 AI 고객사의 결제액 성장률이 나머지 고객군보다 열일곱 배 빠르다는 수치를 내놨다. 같은 주, x402의 한 풀 리퀘스트에 대한 보안 리뷰에서는 세 가지 레퍼런스 SDK 중 두 개가 동시 정산 상황에서 이중 과금을 일으킬 수 있고, Python 구현은 호출자 인증이 전혀 없는 위임 환불 플래그를 그대로 출시했다는 사실이 드러났다. 구글은 별도로 에이전트 도구를 두 방향으로 밀었다. 노트북에서 쿠버네티스까지 그대로 옮겨 쓰는 에이전트 실행 제어판과, 코틀린·JVM에 결정론적 그래프 기반 멀티에이전트 오케스트레이션을 들여온 2.0 릴리스다.</p>
+  </section>
+
+  <main class="body">
+<h2>서론</h2>
+<p>이번 브리프는 2026-12-08부터 2026-12-11까지 72시간을 다룬다. 에이전트 프레임워크·도구, 에이전트 간 및 에이전트-가맹점 결제 프로토콜(x402, AP2, ACP, UCP, MPP, L402 등), 에이전트 신원·인가를 지속적으로 추적하는 열네 번째 이후 편이다. AP2·ACP·UCP 저장소는 이번 창에서는 "오늘의 동향"에 들어갈 만한 자체 사건이 없을 만큼 조용했다 — 자세한 내용은 Gaps 참고. x402·AP2·UCP의 구조에 대한 배경은 이 사이트의 장문 리포트(<a href="../x402-protocol/">x402 프로토콜</a>, <a href="../google-ap2-protocol/">구글 AP2 프로토콜</a>, <a href="../google-ucp-agent-payments/">구글 UCP 에이전트 결제</a>)에 있으므로 여기서는 다시 설명하지 않는다.</p>
+<h2>오늘의 동향</h2>
+<p><strong>Stripe, Claude Duet에서 돈을 다루는 범위를 넓히다.</strong> 12월 10일, Stripe의 제품 세 가지가 Anthropic의 Claude Duet 안에서 프리뷰로 공개됐다. Provisioning은 에이전트가 Vercel, Supabase, Neon, Squarespace 등 외부 소프트웨어 서비스 계정을 찾아 결제하고 프로비저닝하게 해주고, Atlas는 미국 C법인이나 LLC 설립 절차를 시작할 수 있게 하며, Treasury는 Fifth Third Bank가 발행하는 계정을 통해 에이전트 안에서 바로 기업 뱅킹, 입출금, 카드 지출을 처리한다. <em>(벤더 발표)</em><sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> 결제 행위는 사용자 승인을 거쳐야 하고 공급사별로 지출 한도를 걸 수 있으므로, 이 시스템은 완전 자율형이 아니라 승인형이다 — AP2의 만다트 모델과 ACP의 위임 결제 흐름도 사람의 최종 승인을 끼워 넣기 위해 같은 구조를 쓰므로, Stripe만의 안전장치는 아니다.</p>
+<p><strong>Stripe 자체 수치가 "에이전트 상거래는 실재한다"는 주장을 뒷받침하지만, 조건이 붙는다.</strong> 같은 날 올라온 데이터 포스트는 Stripe에서 가장 빠르게 성장한 AI 기업 100곳의 2026년 3분기 결제액 중간 성장률을 전년 대비 378%로 집계했다. 3,500개 이상 AI 기업으로 구성된 더 넓은 코호트의 22%와 대조된다. 상위 100곳 거의 전체가 결제액을 전년 대비 두 배로 늘렸고, 80% 이상은 세 배를 넘겼다. OpenRouter 한 곳만 해도 11월 마지막 주에 약 250조 토큰을 처리했는데, 2025년 12월 첫 주 대비 약 46배다. <em>(벤더 발표)</em><sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> 다만 이 수치는 전적으로 Stripe 자체 결제 데이터에서 나온 것이다. Stripe를 선택한 기업들의 집합일 뿐 시장 전체 조사가 아니므로, "Stripe 고객 사이에서 AI 상거래가 빠르게 성장한다"는 말이지 "어디서나 그렇다"는 말은 아니다.</p>
+<p><strong>x402 자체 리뷰 과정이 세 SDK 중 두 개에서 이중 과금 버그를 잡아냈다.</strong> 12월 10일 머지된 풀 리퀘스트 #4519는 x402의 EVM 배치 정산 경로에 Python 쪽 중개자 관리 바우처 보관 기능을 추가한 것이다.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> 그 리뷰 스레드에서 머지 자체로는 고쳐지지 않은 문제 두 개가 드러났다. TypeScript와 Go SDK에서는 바우처 정산 단계가 직전 검증 단계의 워터마크와 대조하지 않고도 누적 과금액을 올릴 수 있어서, 반복 호출이나 동시성 경합이 생기면 두 언어의 수정이 적용되기 전까지 두 번 과금될 수 있다.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> 별도로, Python의 중개자 설정에는 호출자 신원 확인이 전혀 없는 <code>delegated_refund</code> 플래그가 있다. Go와 TypeScript는 위임 환불을 검증된 호출자 신원에 묶어 두는데, Python은 그렇지 않다. 한 리뷰어는 이를 보안 공백이라고 지적했다.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> 두 이슈 모두 이 브리프 작성 시점까지 열려 있고, 워터마크 버그의 Python 쪽만 발견된 그 PR에서 함께 고쳐졌다. 바로 전날에는 별도 머지 이후 세 SDK가 어긋났다는 것을 자동 점검이 이미 잡아낸 바 있다.<sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> 이틀 연속 SDK 간 불일치가 나왔다는 것은 지켜볼 만한 공정상의 신호지만, 아직 패턴이라 부르기는 이르다. <em>(단일 소스 — 미검증)</em></p>
+<p><strong>구글, 노트북 샌드박스를 그대로 클러스터로 옮기는 제어판을 내놓다.</strong> AX(Agent Executor)는 12월 10일 v0.4 개발자 프리뷰로 공개됐다. 에이전트 작업의 샌드박스, 실행 환경, 네트워크 규칙, 리소스 한도를 YAML 매니페스트로 한 번만 선언하면, <code>kubectl</code>과 비슷한 CLI로 로컬 <code>kind</code> 클러스터와 GKE에서 동일한 매니페스트를 그대로 실행할 수 있다. <em>(벤더 발표)</em><sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup> 발표문은 문제를 솔직하게 짚는다. 지금은 노트북에서 돌던 에이전트를 클러스터로 옮기려면 샌드박스, 파일, 네트워크 규칙, 자격증명, 머신 크기를 거의 처음부터 다시 짜야 한다는 것이다. AX는 ADK나 A2A를 언급하지 않으므로, 이 프로젝트가 그 패밀리에 합쳐질지 독립 레이어로 남을지는 아직 밝혀지지 않았다.</p>
+<p><strong>ADK, 코틀린에서도 프로덕션급 오케스트레이션에 도달하다.</strong> 12월 9일 공개된 ADK for Kotlin 2.0은 그래프 기반 워크플로 DSL(<code>workflow { }</code>, 타입이 지정된 노드, 분류·조인 노드, 사람 검토를 위한 <code>requestInput</code> 단계)을 추가해 ADK Python에 있던 결정론적 오케스트레이션 모델을 코루틴 기반 JVM으로 가져왔다. Claude, OpenAI, Spring AI 모델 모듈과 MCP 툴셋도 함께 들어왔다. <em>(벤더 발표)</em><sup class="footnote-ref"><a href="#ref-8" id="cite-8">[8]</a></sup> 이번 릴리스는 안드로이드 ML Kit의 GenAI 에이전트 API가 이미 내부적으로 ADK Kotlin 위에서 돌고 있다는 사실도 확인해 준다. 그러니 이번 발표는 새 프레임워크 출시보다는, 안드로이드·백엔드 개발자들이 이미 의존하고 있던 것을 다지는 작업에 더 가깝다.</p>
+<h2>왜 중요한가</h2>
+<p>Stripe의 하루와 x402의 하루를 나란히 놓아 보자. 한쪽에서는 결제서비스 제공사가 에이전트 전용 제품을 내놓고 네 자릿수 성장률을 공개하는데, 다른 쪽에서는 그 제품들이 언젠가 올라탈 수도 있는 오픈 결제 프로토콜이 이미 머지된 코드에서 이중 과금 버그를 계속 찾아내고 있다. 두 사실은 서로를 반박하지 않는다. 에이전트가 결제를 대신하는 사업 논리는 실제 사용 데이터를 딛고 점점 커지는 중이고, x402 같은 결제 레일을 받치는 표준 작업은 여전히 세 언어 구현을 서로 일치시키는 지루한 일을 하는 중이다. 이런 SDK 불일치가 있다고 해서 프로토콜 설계 자체가 위험하다는 뜻은 아니다. 리뷰 과정이 두 버그 모두 광범위한 배포 전에 잡아냈기 때문이다. 다만 어떤 제품 발표문에 "x402 지원"이라고 적혀 있다고 해서, 개발자가 고르는 모든 언어에서 똑같은 정확성을 보장한다는 뜻은 아니라는 점을 상기시켜 준다.</p>
+<h2>지켜볼 신호</h2>
+<ul>
+<li>TypeScript와 Go의 워터마크·위임 환불 수정이 Python보다 얼마나 늦게 나오는지 — 그 간격이 벌어진다면 세 SDK가 서로 멀어지고 있다는 뜻이다.</li>
+<li>Stripe의 Claude Duet 제품(Provisioning, Atlas, Treasury)이 프리뷰에서 정식 출시로 넘어가는지, 그리고 ChatGPT나 Gemini 같은 경쟁 에이전트 플랫폼이 비슷한 PSP 통합을 맞대응으로 내놓는지.</li>
+<li>AX가 ADK·A2A 브랜드로 흡수될지, 독립된 쿠버네티스 레이어로 남을지. 전자라면 구글이 에이전트 인프라 스택을 통합하려는 신호고, 후자라면 샌드박싱을 별개의 영역으로 보고 있다는 뜻이다.</li>
+</ul>
+<h2>한계</h2>
+<p>오늘 소개한 네 가지 사안 모두 단일 1차 출처에 의존한다. 벤더의 블로그 글이거나 해당 프로젝트 자체의 깃허브 스레드다. 72시간 창 안에서 네 사안 중 어느 것도 독립 언론 보도가 나타나지 않았기 때문이다. 당일 발표되는 프로토콜 엔지니어링과 벤더 제품 소식에서는 흔한 일이지만, 그 말은 오늘 "동향" 항목들이 각 주체가 스스로 밝힌 내용의 기록으로 읽혀야 한다는 뜻이다. 독립적으로 확인된 사실로 보기는 아직 어렵다. 자세한 내용은 <code>working/gaps.md</code>와 <code>working/uncertainties.md</code>에 있다.</p>
+  </main>
+
+  <section class="references">
+    <h2>참고문헌</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet">Launch and grow your business faster with Stripe in Claude Duet</a>. <span class="venue">Stripe, 2026</span>. <span class="accessed">접근일 2026-12-11.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data">Inside the 100 fastest-growing AI companies on Stripe: Insights from our data</a>. <span class="venue">Stripe, 2026</span>. <span class="accessed">접근일 2026-12-11.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/pull/4519">feat(python): facilitator-managed voucher custody for EVM batch-settlement</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">접근일 2026-12-11.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4663">TS/Go: voucher BeforeSettle omits verify watermark (expectedCharged) (from #4519 review)</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">접근일 2026-12-11.</span></li>
+      <li id="ref-5"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4661">Python SDK: missing delegated caller auth in EVM batch-settlement facilitator</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">접근일 2026-12-11.</span></li>
+      <li id="ref-6"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4643">SDK drift detected 2026-12-09</a>. <span class="venue">GitHub — x402-foundation/x402, 2026</span>. <span class="accessed">접근일 2026-12-11.</span></li>
+      <li id="ref-7"><span class="authors">—</span>. <a href="https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/">Declare AI agent workloads once and run them from your laptop to Kubernetes with AX</a>. <span class="venue">Google Developers Blog, 2026</span>. <span class="accessed">접근일 2026-12-11.</span></li>
+      <li id="ref-8"><span class="authors">—</span>. <a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/">Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</a>. <span class="venue">Google Developers Blog, 2026</span>. <span class="accessed">접근일 2026-12-11.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Deepsearch 하네스로 생성된 리포트. 모든 출처는 2026-12-11 또는 그 이전에 확인되었습니다. 중간 산출물(아웃라인, 주장, 출처, 비평)은 이 리포트와 함께 저장소에 보존됩니다.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

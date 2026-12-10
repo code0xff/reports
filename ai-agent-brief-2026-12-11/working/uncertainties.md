@@ -1,0 +1,6 @@
+# Uncertainties — AI agent brief, 2026-12-11
+
+- Stripe's "100 fastest-growing AI companies" data (c03) is drawn entirely from Stripe's own processing book, which skews toward companies that already use Stripe and excludes AI companies on competing or in-house rails. The 378%-vs-22% comparison is internally consistent but not a market-wide figure; treat the specific multiples as Stripe-cohort statistics, not an industry-wide growth rate.
+- The double-charge risk in x402 batch-settlement (c04) is described in the issue as a possibility under "a repeated settle (or concurrent drift)," not as an incident that has occurred against a live facilitator. It is a code-review finding, not a confirmed exploit in production.
+- Whether Google's AX overlaps or will eventually fold into ADK/A2A is not addressed on the AX launch page itself (c07) — the two projects are not cross-referenced there, so their long-term relationship is a reasonable inference from Google's existing agent-tooling portfolio, not a stated plan.
+- Claude Duet's "check in with you before taking important actions" gating (c02) is Stripe's/Anthropic's description of the UX, not something independently tested in this brief; the actual approval-prompt behavior for edge cases (e.g., a spending-limit boundary) is unverified.
