@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-14 — Deepsearch</title>
+<meta name="description" content="One contributor&#x27;s six-issue sweep finds a scope-widening bug and a double-settlement path in x402, while a silent CI failure left commit signing unenforced for days.">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-14/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-14">
+<meta property="og:description" content="One contributor&#x27;s six-issue sweep finds a scope-widening bug and a double-settlement path in x402, while a silent CI failure left commit signing unenforced for days.">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-14/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-14">
+<meta name="twitter:description" content="One contributor&#x27;s six-issue sweep finds a scope-widening bug and a double-settlement path in x402, while a silent CI failure left commit signing unenforced for days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-14</h1>
+    <p class="subtitle">One contributor&#x27;s six-issue sweep finds a scope-widening bug and a double-settlement path in x402, while a silent CI failure left commit signing unenforced for days.</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-14</span>
+      <span><strong>Tags</strong> —</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-14.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>A single contributor filed six issues against x402 within 25 seconds of each other on December 12, and two of them matter: a facilitator that registers two networks in one blockchain namespace silently accepts payments on every chain in that namespace, and Solana payments carrying a seller-set memo can settle twice because the facilitator's deduplication never looks at the memo at all. The same week brought a second, unrelated settlement failure: the public reference facilitator rejects a valid smart-account payment that the blockchain itself accepts. A quieter governance problem followed it. The GitHub Action that enforces signed commits on every pull request has been failing to start since December 10, so x402's signing requirement has gone unenforced for four days without anyone deciding to turn it off.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This brief covers 2026-12-11 through 2026-12-14, continuing a standing watch on agent frameworks and tooling, agent-to-agent and agent-to-merchant payment protocols (x402, AP2, ACP, UCP, MPP, L402, Visa's Trusted Agent Protocol, and related work), and agent identity and authorization. Every item below comes from the x402 repository; AP2, ACP, UCP, MPP, and the card networks produced nothing dated inside the window (see Limitations). Background on x402's architecture is in the site's longer report (<a href="../x402-protocol/">x402 protocol</a>), which this brief does not re-explain.</p>
+<h2>What moved</h2>
+<p><strong>A facilitator that registers two networks accepts payments on every chain in their namespace.</strong> x402 matches a facilitator's registered networks against CAIP-2 identifiers like <code>eip155:8453</code> (Base) or <code>eip155:84532</code> (Base Sepolia). Issue #4700, filed December 12, reports that registering two or more networks under one namespace causes both the TypeScript and Python implementations to derive a wildcard pattern (<code>eip155:*</code>) instead of matching the two networks actually registered. A facilitator configured for Base and Base Sepolia alone will also accept and settle payment requirements for every other EVM chain under <code>eip155</code>, chains its operator never agreed to serve.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> A second contributor's comment the same day complicates the fix: existing regression tests from issue #3172 already assert this wildcard behavior for two Stellar networks, so the pattern may have been a deliberate, if undocumented, choice rather than an oversight. That contributor says a patch matching the registered list exactly, across TypeScript, Python, and Go, is ready to open once the maintainers say which behavior they want.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> Whichever way it resolves, <code>/supported</code> currently advertises only the networks a facilitator lists, while <code>verify</code>/<code>settle</code> silently serve more than that.</p>
+<p><strong>On Solana, a seller's own invoice reference can let one payment settle twice.</strong> The exact-SVM scheme tells a client to use a seller-set <code>extra.memo</code> instead of a random nonce when the seller provides one, but the facilitator's duplicate-payment check still keys on the full transaction payload, not the memo. Issue #4699, also filed December 12, reports reproducing this on devnet: two payments for the same offer, carrying the identical memo, both settle.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> A seller who maps that memo to an invoice, which is the use case the field exists for, gets two payments against what they recorded as one. The same filer also flagged, in a separate issue, that the core TypeScript and Python facilitator libraries throw raw exceptions for an unregistered version, scheme, or network instead of returning the documented <code>isValid: false</code>, so every caller has to wrap facilitator calls in its own try/catch to get the error-handling behavior the spec describes.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> <em>(unverified — single source)</em></p>
+<p><strong>Separately, the public reference facilitator refuses a smart-account payment the chain itself accepts.</strong> Issue #4702, filed by a different reporter on December 12, documents six reproductions over 36 minutes: an ERC-4337 smart account authenticating through ERC-1271 sends a standard <code>exact</code> USDC payment on Base Sepolia, <code>verify()</code> accepts it, and <code>settle()</code> then rejects it with <code>invalid_exact_evm_signature</code>, even though the same <code>transferWithAuthorization</code> call succeeds when simulated directly against chain state with the facilitator's own relayer as sender.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> The reporter's account uses a P-256 signer behind a permission policy, producing a 70-byte signature instead of the usual 65 bytes, which points at signature-length handling as the likely fault line; the issue itself stops short of diagnosing the facilitator's code. Nothing about this blocks a conventional EOA wallet. It blocks exactly the account-abstraction path x402 would need for agents that hold policy-scoped keys rather than raw private keys. <em>(unverified — single source)</em></p>
+<p><strong>x402's signed-commit requirement has gone unenforced for four days, and nobody noticed by looking.</strong> The repository's "Pull Request Labeler" workflow runs a second job, <code>check-verified-commits</code>, that labels unsigned commits and warns contributors to rebase. Issue #4683 reports that the entire workflow has failed at startup (zero jobs run, no logs, no visible error) on all 25 of the most recent pull-request runs, spanning December 10 to 11 across 12 different contributor accounts.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> Because the failure produces no error a human would notice in the PR view, the signing requirement has been silently off for anyone who happened to push in that window. The reporter, working from a contributor's-eye view with no access to the Actions configuration, cannot say why the workflow stopped starting.</p>
+<h2>Why it matters</h2>
+<p>Three unrelated reports, one pattern: x402's review process is good at catching bugs in the payment logic itself, and blind to failures in the infrastructure that is supposed to catch everything else. The network-wildcard and memo-dedup bugs are the kind of thing a determined reviewer finds by reading the matching code line by line, which is what happened. The CI failure is the kind of thing nobody finds that way, because it doesn't fail loud — it just stops running, and the gate it was supposed to hold stays open by default. A protocol whose fund-moving code gets this much scrutiny can still ship four days of unenforced commit signing without anyone deciding that on purpose, which says the review bandwidth and the infrastructure monitoring are two different budgets, not one.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>Which way #4700 resolves: "wildcard was intentional, document it," or "wildcard was a bug, patch lands." The drafted fix is ready to open either way.</li>
+<li>Whether the facilitator team can reproduce #4702 against other ERC-1271 wallets, or whether it is specific to the reporter's 70-byte P-256 signature path.</li>
+<li>How long #4683's labeler stays broken, and whether any PR merged with an unsigned commit during the gap.</li>
+</ul>
+<h2>Limitations</h2>
+<p>All five sources this brief cites are GitHub issues filed against x402-foundation/x402 in the three days before publication; none has a merged fix, and none has drawn independent press coverage yet, which is ordinary for bug reports this fresh. AP2, ACP, UCP, MPP/Tempo, and the card networks produced no news dated inside the 72-hour window — web searches for each surfaced only older coverage, including Google and Mastercard's April 2026 donation of AP2 and Verifiable Intent to the FIDO Alliance and Visa's ongoing Agentic Ready expansion, neither of which is new this week. See <code>working/gaps.md</code> for the full accounting.</p>
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">mgillr</span>. <a href="https://github.com/x402-foundation/x402/issues/4700">Registering two networks of one namespace makes a facilitator accept every chain in it</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-14.</span></li>
+      <li id="ref-2"><span class="authors">mgillr</span>. <a href="https://github.com/x402-foundation/x402/issues/4699">spec (exact SVM): with extra.memo set, the Memo no longer makes payments unique</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-14.</span></li>
+      <li id="ref-3"><span class="authors">mgillr</span>. <a href="https://github.com/x402-foundation/x402/issues/4696">Core facilitator: verify() and settle() throw for an unregistered version, scheme or network instead of returning isValid: false</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-14.</span></li>
+      <li id="ref-4"><span class="authors">kupermind</span>. <a href="https://github.com/x402-foundation/x402/issues/4702">x402.org facilitator (Base Sepolia): settle refuses an ERC-1271 smart-account payment that verify and the token accept</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-14.</span></li>
+      <li id="ref-5"><span class="authors">gazoy</span>. <a href="https://github.com/x402-foundation/x402/issues/4683">[Bug]: Pull Request Labeler workflow fails at startup on every PR, so signed-commit checking never runs</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-14.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-14. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

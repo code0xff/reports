@@ -1,0 +1,6 @@
+# Uncertainties
+
+- Whether the network-wildcard behavior in #4700 is a bug or an intentional (if undocumented) design choice is genuinely open: a commenter notes the existing regression tests for #3172 assert the wildcard behavior for Stellar networks, suggesting someone decided this on purpose at some point, even though the spec never says so and `/supported` doesn't reflect it.
+- The ERC-1271 facilitator failure (#4702) is reported against the public x402.org reference facilitator specifically; whether other (self-hosted or commercial) facilitator implementations have the same signature-handling bug is untested and unclaimed by the reporter.
+- #4683's signed-commit enforcement gap is dated from when the Actions runs started failing (2026-12-10), not from when commit signing was last actually verified — it is possible, though unconfirmed, that the gap is narrower or wider than the 25-run sample shows.
+- Whether any of today's five issues represents a security vulnerability under active exploitation, versus a correctness bug noticed in the course of ordinary development or testing, is not established by the source material; all read as responsible disclosure through the normal issue tracker, not incident reports.
