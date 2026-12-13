@@ -1,0 +1,10 @@
+title: x402 closes its own bugs and opens a new scheme — daily brief, 2026-12-13
+subtitle: A two-day repair cycle on the SDKs, a fourth settlement scheme, and a spec question AP2 hasn't answered yet
+title_ko: x402, 이틀 만에 버그를 고치고 새 정산 방식을 열다 — 데일리 브리프, 2026-12-13
+subtitle_ko: SDK 복구는 이틀 만에 끝났고, 네 번째 정산 스킴이 생겼고, AP2는 아직 답하지 않은 질문을 안고 있다
+slug: ai-agent-brief-2026-12-13
+lang: en
+langs: [en, ko]
+date: 2026-12-13
+tags: [x402, AP2, mppx, agent-payments, agent-frameworks]
+status: ready
