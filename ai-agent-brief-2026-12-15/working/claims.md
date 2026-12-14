@@ -1,0 +1,11 @@
+# Claims
+
+c01. x402's SVM batch-settlement client discovers and adopts an existing payment channel by matching payer, fee payer, mint, signer, grace period and salt, but not the channel's fund-distribution target — so a client that has paid two sellers through one facilitator can be handed the channel addressed to the wrong seller, and every subsequent request (and refund) fails with `invalid_batch_settlement_svm_channel_state` until the client is restarted with discovery disabled.
+
+c02. The x402 MCP v2 transport spec's own documented settlement-failure example cannot be parsed by the text-fallback path the same spec defines: the abbreviated `accepts: [...]` inside the example's `content[0].text` does not match the `structuredContent` field it is supposed to mirror, so a client written to the documented fallback gets a JSON decode error on the example itself.
+
+c03. A newly filed x402 feature proposal would let a seller publish a signed, non-binding refund policy at a well-known URL, closing part of the gap identified by the proposer: the core x402 v1 spec has no refund, dispute, chargeback, or escrow mechanism, so settlement is final by default and buyers carry all delivery risk unless a seller opts into one of several competing, custody-requiring extension proposals.
+
+c04. Google, MIT Media Lab's Project NANDA, and Cisco Outshift's AGNTCY jointly published an architecture, backed by a co-authored paper, that treats AI Catalog and Agentic Resource Discovery (ARD) as the shared discovery substrate rather than having each project define its own descriptor format — NandaIndex now formats its entries as AI Catalog records, and AGNTCY's Agent Directory Service exchanges standard AI Catalog entries with NandaIndex, moving agent discovery from three separate projects toward one shared format with project-specific extension fields.
+
+c05. None of these four items has independent press coverage as of 2026-12-15: all three x402 items are open GitHub issues with no maintainer reply yet, and the Google/NANDA/AGNTCY announcement is a vendor/project blog post with no third-party analysis yet, which is ordinary for material this fresh but means every claim above rests on a single filer's or publisher's account.

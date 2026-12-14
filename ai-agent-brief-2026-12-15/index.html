@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-15 — Deepsearch</title>
+<meta name="description" content="x402&#x27;s wrong-channel bug and refund proposal, and Google, MIT, and Cisco align on one agent-discovery format">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-15/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-15">
+<meta property="og:description" content="x402&#x27;s wrong-channel bug and refund proposal, and Google, MIT, and Cisco align on one agent-discovery format">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-15/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-15">
+<meta name="twitter:description" content="x402&#x27;s wrong-channel bug and refund proposal, and Google, MIT, and Cisco align on one agent-discovery format">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-15</h1>
+    <p class="subtitle">x402&#x27;s wrong-channel bug and refund proposal, and Google, MIT, and Cisco align on one agent-discovery format</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-15</span>
+      <span><strong>Tags</strong> —</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-15.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>Google published a joint discovery architecture with MIT Media Lab's Project NANDA and Cisco Outshift's AGNTCY on December 14, and the headline is less a new protocol than an agreement to stop building three of them: NandaIndex now formats its entries as AI Catalog records, and AGNTCY's Agent Directory Service exchanges those same records with NandaIndex: agent discovery is heading toward one shared format with project-specific extensions, replacing the three incompatible ones each project had been building on its own. The rest of this brief's activity sits one layer down, in x402. A client-side bug can hand a payer the wrong seller's settlement channel when one facilitator serves several sellers, failing every subsequent payment until the client restarts with channel discovery turned off. The protocol's own MCP documentation has an example that violates the parsing rule it exists to demonstrate. And a new proposal would let a seller publish a signed refund promise without anyone taking custody of funds — a small piece of a gap the proposer names directly: x402's core spec still has no refund, dispute, or chargeback mechanism at all.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This brief covers 2026-12-12 through 2026-12-15, continuing a standing watch on agent frameworks and tooling, agent-to-agent and agent-to-merchant payment protocols (x402, AP2, ACP, UCP, MPP, L402, Visa's Trusted Agent Protocol, and related work), and agent identity, discovery, and authorization. AP2, ACP, UCP, MPP, and the card networks produced nothing dated inside the window; see Limitations. Background on x402's architecture is in <a href="../x402-protocol/">x402 protocol</a>; on agent identity schemes, see <a href="../know-your-agent-kya/">Know Your Agent</a> and <a href="../agent-identity-reputation-registry/">agent identity and reputation registries</a>. Neither of those earlier reports covers agent discovery specifically, which is the gap this brief's lead item fills in.</p>
+<h2>What moved</h2>
+<p><strong>Google, MIT Media Lab, and Cisco Outshift agreed on one discovery format instead of three.</strong> Agent discovery has had the same problem that early address books did: every project picks its own record shape, so nothing outside that project can read it. Google's Agentic Resource Discovery (ARD) spec, MIT Media Lab's Project NANDA, and Cisco Outshift's AGNTCY had each been building a version of this independently. In a post on the Google Developers Blog, engineers from Google, MIT, and Cisco describe a joint architecture, backed by a co-authored paper, that collapses the three into a layered pair: AI Catalog as the shared record format (a machine-readable inventory any provider publishes at <code>/.well-known/ai-catalog.json</code>) and ARD as a read-only query and routing layer on top of it. NandaIndex, the paper says, now formats its own index entries as AI Catalog records, adding its metadata through a namespaced <code>org.projectnanda</code> extension block rather than a separate schema.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> AGNTCY's Agent Directory Service exchanges standard AI Catalog entries with NandaIndex the same way.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> The paper works through who gets left out by a provider-hosted catalog file and proposes fallbacks for each: an SMB with no catalog server of its own registers a pointer record with NandaIndex, and a developer with no domain gets identified by a verified handle or a portable DID.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> The post is blunt about why interoperability matters more here than in most discovery problems: "you cannot separate agent discovery from agent governance, identity, and trust."<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> An unverified entry in a shared catalog is not a minor nuisance; it is a route for an agent to be handed a tool, a price, or a counterparty it has no way to check. None of this is a ratified standard. The only IETF artifact cited is an individual Internet-Draft, and the post calls the result an "open discovery stack" with "open working groups," not a finished spec. <em>(early signal)</em></p>
+<pre class="mermaid">graph TD
+    AIC[&quot;AI Catalog — shared record format&lt;br/&gt;/.well-known/ai-catalog.json&quot;]
+    ARD[&quot;ARD — read-only query and routing layer&quot;]
+    NANDA[&quot;NandaIndex (MIT Media Lab)&quot;]
+    AGNTCY[&quot;AGNTCY Agent Directory Service (Cisco Outshift)&quot;]
+    ARD --&gt; AIC
+    NANDA -- &quot;formats entries as&quot; --&gt; AIC
+    AGNTCY -- &quot;exchanges entries with&quot; --&gt; NANDA
+    AGNTCY -- &quot;formats entries as&quot; --&gt; AIC</pre>
+<p><em>What the December 14 post asserts: AI Catalog is the shared record format underneath ARD's query layer, and both NandaIndex and AGNTCY's directory now read and write that format instead of their own.</em></p>
+<p><strong>A client-side channel-discovery bug can hand an x402 batch-settlement payer the wrong seller's channel.</strong> x402's Solana batch-settlement mode lets a client reuse an open payment channel instead of authorizing a new one per request. When a client restarts without its own channel-storage cache, it recovers the channel from chain by matching payer, fee payer, mint, signer, grace period, and salt, but not the channel's fund-distribution target, the field that actually determines who gets paid. Issue #4713, filed December 14 with a devnet reproduction, shows the failure mode this produces: one facilitator serving two sellers can discover and adopt seller A's channel for a payment meant for seller B, after which every request against either seller fails with <code>invalid_batch_settlement_svm_channel_state</code>, including <code>refund()</code>, which does the same lookup.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> The filer has a patch, matching the channel's distribution hash against the payment's actual <code>payTo</code> before accepting it as reusable, and says it's ready to open as a PR pending maintainer sign-off. The interim workaround, disabling discovery and forcing a persistent channel store, defeats part of the point of batch settlement, which is to let an agent reconnect without re-authorizing every seller it has already paid. <em>(unverified — single source)</em></p>
+<p><strong>The MCP v2 spec's settlement-failure example cannot be parsed by the fallback path it documents.</strong> x402's Model Context Protocol transport spec tells a text-only MCP client to fall back to parsing <code>content[0].text</code> as JSON when it can't read <code>structuredContent</code> directly, and the two are supposed to match. Issue #4728, filed December 14, found that the spec's own Settlement Failure example doesn't: the example abbreviates the inner <code>accepts</code> array in the text version as a literal <code>[...]</code>, which fails to parse as JSON.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> It's documentation-only; no shipping SDK is reported to reproduce the same shortcut. But it means a reader following the spec exactly, on the example meant to teach them the fallback, hits a decode error on the first try.</p>
+<p><strong>A seller-side refund proposal would add a signed promise without adding custody.</strong> Issue #4731, filed December 14, starts from a fact about x402 that's easy to miss because nothing forces it into view: the 637-line v1 spec never mentions refund, dispute, chargeback, reversal, escrow, or SLA.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> Settlement is final by default, and every existing proposal to change that, the filer lists seven open ones, requires either a new payment scheme or a third party holding funds in escrow. This proposal avoids both. A seller optionally publishes one signed JSON document at <code>/.well-known/x402-refund</code>, scoped to specific hosts, payees, and payment schemes, stating a claim window and a remedy (refund, credit, or redelivery) and committing to terms like "charge nothing to claim this" and "pay only from the named payee."<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> A buyer or directory checks the signature offline; a missing file just means no promise was made, not that one was broken. The filer is careful about what this does and doesn't prove: "a verified signature shows who signed the document and what it says... it does not prove the seller is solvent, will pay, or that the payment happened."<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> Whether that limitation makes the convention a meaningful floor or a reputational fig leaf is exactly the kind of thing the working group questions attached to the issue are trying to settle: should it stay a display-only convention, or become a registered extension that clients and indexers actually weight? <em>(early signal)</em></p>
+<h2>Why it matters</h2>
+<p>Discovery and settlement are maturing on the same axis, one layer apart. ARD and AI Catalog's convergence is an admission that unverified discovery is itself a security problem, not a UX inconvenience. The governance language in that post exists because a catalog entry is the thing an agent trusts before it ever reaches a payment. The x402 items are the payment layer's version of the same question, arriving a step behind: a protocol that got identity and routing largely right for the common case is still filling in what happens when routing picks the wrong counterparty (#4713) or when the money has already moved and something needs to be undone (#4731). Both gaps show up only at the edges (restart timing, multi-seller facilitators, delivery disputes), which is also why none of the four items here has drawn a maintainer reply or outside coverage yet.</p>
+<p>The pattern worth watching isn't any one bug. It's that discovery and settlement keep needing the same answer to who you trust when the straightforward case fails, and each project is still answering it on its own schedule.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>Whether #4713's distribution-hash fix lands as a PR, and whether any production facilitator serving multiple sellers has silently hit this before the fix shipped.</li>
+<li>Whether #4731 stays a display-only convention or gets registered as a weighted extension; the working-group questions attached to the issue say that decision hasn't been made.</li>
+<li>Whether AI Catalog / ARD convergence produces an actual RFC, or stays at the individual-draft stage the post itself acknowledges.</li>
+<li>Whether any shipping x402 MCP client shares the parsing shortcut in #4728's example, or the bug stays confined to the documentation.</li>
+</ul>
+<h2>Limitations</h2>
+<p>All three x402 items are open GitHub issues with no maintainer reply as of publication, and the Google/NANDA/AGNTCY discovery post has drawn no independent press or technical analysis yet. That's ordinary for material filed or published inside the last 72 hours, but every claim above rests on one filer's or publisher's account. AP2, ACP, UCP, MPP/Tempo, and the card networks produced no news dated inside the window; see <code>working/gaps.md</code> for what was checked and ruled out, including a fourth x402 candidate: a Bazaar indexing report that, on inspection of the thread, turned out to be a pagination misunderstanding, not a bug.</p>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
+(function(){
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('pre.mermaid'));
+  if(!nodes.length) return;
+  nodes.forEach(function(n){
+    n.dataset.src = n.textContent;
+    n.style.visibility = 'hidden';
+  });
+  function effective(){
+    var t = document.documentElement.dataset.theme;
+    if(t === 'dark' || t === 'light') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function draw(){
+    mermaid.initialize({startOnLoad:false, securityLevel:'strict',
+      theme: effective() === 'dark' ? 'dark' : 'neutral',
+      themeVariables:{fontSize:'15px'},
+      fontFamily:'"Noto Sans", "Noto Sans KR", system-ui, sans-serif'});
+    nodes.forEach(function(n){
+      n.removeAttribute('data-processed');
+      n.textContent = n.dataset.src;
+    });
+    mermaid.run({nodes:nodes}).then(function(){
+      nodes.forEach(function(n){ n.style.visibility = 'visible'; });
+    });
+  }
+  draw();
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(btn) btn.addEventListener('click', function(){ setTimeout(draw, 0); });
+})();
+</script>
+
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7535062">A Global Switchboard for the Agentic Web: Connecting Discovery Islands Across Enterprises, SMBs, and Individuals</a>. <span class="venue">SSRN (MIT Media Lab / Cisco Outshift / Google), 2026</span>. <span class="accessed">Accessed 2026-12-15.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/">Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog</a>. <span class="venue">Google Developers Blog, 2026</span>. <span class="accessed">Accessed 2026-12-15.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4713">[Bug]: SVM batch-settlement client discovery adopts a channel to a different payTo</a>. <span class="venue">x402-foundation/x402 (GitHub), 2026</span>. <span class="accessed">Accessed 2026-12-15.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4728">[Bug]: MCP v2 settlement failure example cannot be parsed by a text-only client</a>. <span class="venue">x402-foundation/x402 (GitHub), 2026</span>. <span class="accessed">Accessed 2026-12-15.</span></li>
+      <li id="ref-5"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4731">[Feature]: Refund convention — a signed promise a seller publishes (no custody)</a>. <span class="venue">x402-foundation/x402 (GitHub), 2026</span>. <span class="accessed">Accessed 2026-12-15.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-15. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

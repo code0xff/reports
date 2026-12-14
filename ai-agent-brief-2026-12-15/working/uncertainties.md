@@ -1,0 +1,6 @@
+# Uncertainties
+
+- **#4713 (wrong-channel bug):** vendor-stated by a single reporter, with a proposed fix and claimed unit test that has not yet been opened as a PR or reviewed. The severity (silent misdelivery vs. the observed hard failure mode) depends on whether `assertClaimChannel` on the facilitator side is actually the only backstop; the issue cites it but does not show the facilitator-side code.
+- **#4728 (MCP v2 example bug):** narrowly scoped to the spec's own documentation example, not (as far as reported) to any shipping SDK's runtime behavior. Whether any SDK's text-fallback parser has the same gap is untested and unclaimed by the reporter.
+- **#4731 (refund convention):** an early-stage proposal with open design questions the filer poses to the working group (convention vs. registered extension; fixed vs. advertised URL; display-only vs. machine-weighted). Likely to change materially before (or instead of) merging — treat anything beyond "a proposal exists" as provisional.
+- **Google/NANDA/AGNTCY discovery architecture:** presented as an "open discovery stack," not a ratified standard; the only IETF artifact named is an individual Internet-Draft (work in progress by definition). Adoption claims (SAP Agent Gateway as "generally available," Cisco's "AI Catalog" backend) come from the announcing post itself and are vendor-stated.

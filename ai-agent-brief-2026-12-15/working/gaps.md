@@ -1,0 +1,6 @@
+# Gaps
+
+- **No independent confirmation yet for any of the four items.** The three x402 issues (#4713, #4728, #4731) have no maintainer reply as of 2026-12-15, and the Google/NANDA/AGNTCY discovery post has drawn no third-party press or analysis yet. All four are same-day primary material; see `uncertainties.md`.
+- **AP2, ACP, UCP, MPP/Tempo, and the card networks (Visa Trusted Agent Protocol, Mastercard Agent Pay) produced nothing dated inside the 72-hour window.** Web and feed searches for each surfaced only older coverage (AP2's 2025 launch and its FIDO Alliance donation; Visa/Mastercard's October 2025 launches). `mppx` (wevm's MPP client library) shipped several point releases inside the window (0.22.14 through 0.22.18 on Dec 12-14), but each is a routine dependency/patch bump with no changelog content substantial enough to support an independent claim, so none is cited.
+- **X/LinkedIn.** No item this week appears to have broken first on either platform and nowhere else; nothing to record as a gap on that front for this brief.
+- **coinbase/cdp-sdk#895** (x402 Bazaar indexing "stuck" at 100) was scouted and dropped: the issue thread itself resolved it as a pagination misunderstanding (the API paginates at 100, not a true indexing stall), so it does not support an independent claim.
