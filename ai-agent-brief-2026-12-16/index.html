@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-16 — Deepsearch</title>
+<meta name="description" content="A DNS proof for x402 payout addresses meets a stale-copy problem it can&#x27;t fix, plus a pricing-negotiation gap, an ACP idempotency split, and a Tempo payer-attribution bug">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-16/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-16">
+<meta property="og:description" content="A DNS proof for x402 payout addresses meets a stale-copy problem it can&#x27;t fix, plus a pricing-negotiation gap, an ACP idempotency split, and a Tempo payer-attribution bug">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-16/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-16">
+<meta name="twitter:description" content="A DNS proof for x402 payout addresses meets a stale-copy problem it can&#x27;t fix, plus a pricing-negotiation gap, an ACP idempotency split, and a Tempo payer-attribution bug">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, AI developer tools, and AI agent payments — daily brief, 2026-12-16</h1>
+    <p class="subtitle">A DNS proof for x402 payout addresses meets a stale-copy problem it can&#x27;t fix, plus a pricing-negotiation gap, an ACP idempotency split, and a Tempo payer-attribution bug</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-16</span>
+      <span><strong>Tags</strong> —</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-16.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>Four items this window, all open proposals or bugs rather than shipped fixes, and all variations on the same problem: a signature can prove who committed to a fact, not whether a copy of that fact is still true, or whether sibling specs even agree on what a retry means. x402 picked up a DNS-anchored proof that a <code>payTo</code> address belongs to a seller. In the same thread, a seller describes losing money to a stale copy of that same address sitting in a third-party directory, which no signature can fix. A second x402 proposal would let buyers negotiate price before settlement, and a reviewer's second pass found the reference implementation doesn't yet check that the buyer redeeming an agreed price is the buyer who negotiated it. The Agentic Commerce Protocol has three sibling RFCs that disagree about what a 409 means. And Tempo's session layer silently can't tell who paid when the paying key was authorized through TIP-1166's newer account type.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This brief covers 2026-12-13 through 2026-12-16, continuing a standing watch on agent frameworks and tooling, agent-to-agent and agent-to-merchant payment protocols (x402, AP2, ACP, UCP, MPP, L402, Visa's Trusted Agent Protocol, and related work), and agent identity, discovery, and authorization. AP2, UCP, L402, and the card networks produced nothing dated inside the window; see Limitations. Background on x402's architecture is in <a href="../x402-protocol/">x402 protocol</a>; on the identity gap this brief's lead item responds to, see <a href="../know-your-agent-kya/">Know Your Agent</a>. Yesterday's brief covered a refund-promise proposal (#4731) built on the same observation driving today's lead item: x402's spec has no mechanism for a seller to prove anything about itself beyond what its own server asserts.</p>
+<h2>What moved</h2>
+<p><strong>A DNS record would let a buyer verify an x402 seller's payout address independently of the server that quotes it. A seller in the same thread describes the problem it doesn't solve.</strong> Every field in a 402 response, including <code>payTo</code>, comes from the resource server. If that server is compromised, nothing in the protocol lets a client notice. Issue #4740, filed December 15, proposes a TXT record at <code>_x402-payto.&lt;host&gt;</code>: one entry per wallet and network, signed by the wallet itself over a fixed message, so a client can check <code>payTo</code> against a second control plane the server doesn't own.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> The thread moved fast. A commenter pointed to a near-identical working-group draft already running in beta, and the filer agreed to drop their own format in favor of it rather than ship a second standard for the same fact. The thread's most useful contribution came from a third commenter, a seller who rotated their receiving wallet on November 16 and found, four weeks later, that two directories an agent would consult before paying were still serving the retired address: one holding 26 stale rows, one also quoting a stale price.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> Every live 402 from that seller was correct the whole time; the copies weren't. A signature on the record proves who committed to an address. It says nothing about whether a cached copy of that commitment is still current, which is exactly the failure that cost this seller money. The commenter's fix is one field: a date.</p>
+<p><em>(unverified — single source)</em></p>
+<p><strong>A buyer-initiated pricing extension for x402 is being revised in public, and the second review round found a buyer-isolation gap in the reference code.</strong> x402's price is fixed at challenge time: <code>accepts[].amount</code> is the number, and a client pays it or walks away. Issue #4710, filed December 13, proposes an optional <code>negotiation</code> extension: a client POSTs a signed offer, the server replies ACCEPT, COUNTER_OFFER, or REJECT, and nothing about settlement changes.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> The first review round changed the proposal's spine: the agreed price now gets folded into <code>accepts[].amount</code> at the 402 door, so a negotiated price is enforceable by existing facilitators and spend caps instead of sitting invisibly inside an extension field. The filer updated the reference implementation to match within the same thread. The second review round, on that updated code, found the part the spec promises but the code doesn't check: agreements are supposed to be scoped per buyer, but the redemption path never compares the person redeeming a quote against the buyer who negotiated it — so anyone holding a quote id could settle someone else's negotiated price.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> <em>(early signal)</em></p>
+<p><strong>Three Agentic Commerce Protocol RFCs disagree about what a 409 response means, and a provider sharing one idempotency layer across them can fail its own schema.</strong> SEP #120 rewrote ACP's idempotency rules for Checkout and Delegate Payment, splitting a retried request into 422 ("stop, the resend conflicts") and 409 ("wait, the original is still running"). Delegate Authentication shipped two weeks earlier and was never updated: it still returns 409 for the case the other two now call 422, and its OpenAPI schema has no 422 response and a closed error-code enum that doesn't include the terms SEP #120 introduced.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> Issue #342, filed December 13, traces the practical failure: a provider implementing one shared idempotency middleware across all three ACP APIs, which the Checkout RFC itself recommends, produces a Delegate Authentication response that can't validate against Delegate Authentication's own schema. The filer offers two fixes: align Delegate Authentication fully with SEP #120, breaking for existing clients, or make a narrower patch that just adds the missing error codes and switches one status code. No maintainer has weighed in yet.</p>
+<p><strong>Tempo's session payment layer can't attribute a payment to its payer when the paying key came from a newer account type.</strong> <code>tempo.session</code>, part of the mppx toolchain for Tempo-based micropayments, resolves who paid a transaction through a signer-verification helper that recognizes three credential types, but not the TIP-1166 "configurable account" type, a newer way to authorize an access key. Issue #1553, filed December 15, reports that a payment signed this way gets no payer at all: <code>verifiedSigner</code> returns null, so credential-source checks reject the payment and fee-sponsorship checks silently find no one to sponsor.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> The filer's proposed fix is specific about what proof is actually required: not just that the configurable account named itself as payer, which anyone could sign, but that the account's own cryptographic commitment verifies against the key that signed the transaction. A correct fix and a forgeable shortcut look almost identical in code; the issue exists because an earlier implementation attempt apparently risked the shortcut.</p>
+<h2>Why it matters</h2>
+<p>Every item here is the same shape of gap, one layer removed from the last one. x402's #4740 thread is explicit about it: a signature proves who committed to a fact, and nothing more. It doesn't prove the fact is current (the stale-directory case), it doesn't prove the signer is who the protocol thinks they are without an explicit buyer check (#4710's isolation gap), and it doesn't travel automatically between sibling specs that were supposed to agree on a shared concept like idempotency (#342) or a shared concept like payer identity (#1553). None of these are protocol-breaking on their own. All four are the kind of gap that only shows up once a spec has enough independent implementers and enough production traffic that someone hits the edge the original author didn't test. That's a sign of the ecosystem maturing, not of it being broken. It means the next few months of work on every one of these protocols looks like this: narrow, unglamorous, filed by whoever got burned first.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>Whether #4740 converges on the <code>x402-trust-board</code> draft the filer agreed to adopt, and whether a staleness date gets added to it as the commenter proposed.</li>
+<li>Whether #4710's buyer-binding gap gets fixed in the reference implementation before a spec PR is opened, or ships into a PR with the gap still open.</li>
+<li>Which fix ACP's maintainers pick for #342, full SEP #120 alignment (breaking) or the narrower patch, and whether it comes with a deprecation window for Delegate Authentication's current 409 behavior.</li>
+<li>Whether #1553's proposed fix lands as a PR, and whether any production Tempo integration has been silently dropping sponsorship for configurable-account payments before the fix ships.</li>
+</ul>
+<h2>Limitations</h2>
+<p>All four items are open GitHub issues with no maintainer merge decision as of publication; three have active review threads, one has none yet. Every claim here rests on the filer's or commenter's own account, including the production-impact story in #4740, which is a single seller's self-report naming no directory publicly. AP2, UCP, L402, and the card networks produced no item dated inside the window; see <code>working/gaps.md</code> for what was checked and ruled out, including two narrower x402 engineering-drift issues (#4741, #4743) that were real but judged too small to include alongside the four above.</p>
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4740">[Feature]: _x402-payto DNS record for sellers to declare their payTo address</a>. <span class="venue">GitHub (x402-foundation/x402), 2026</span>. <span class="accessed">Accessed 2026-12-16.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4710">[Feature]: optional negotiation extension — machine-negotiated unit price before settlement</a>. <span class="venue">GitHub (x402-foundation/x402), 2026</span>. <span class="accessed">Accessed 2026-12-16.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/issues/342">Delegate Authentication idempotency rules predate SEP #120 and contradict checkout and delegate payment</a>. <span class="venue">GitHub (agentic-commerce-protocol/agentic-commerce-protocol), 2026</span>. <span class="accessed">Accessed 2026-12-16.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://github.com/wevm/mppx/issues/1553">tempo.session: access keys authorized by a TIP-1166 configurable account are never attributed to their payer</a>. <span class="venue">GitHub (wevm/mppx), 2026</span>. <span class="accessed">Accessed 2026-12-16.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-16. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
