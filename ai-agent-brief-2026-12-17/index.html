@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, developer tools, and agent payments — daily brief, 2026-12-17 — Deepsearch</title>
+<meta name="description" content="A payment network for agents to hire each other, a metered-streaming spec for x402, two Tempo payment-infra bugs, and Stripe&#x27;s new defense against AI token abuse.">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-17/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-17">
+<meta property="og:description" content="A payment network for agents to hire each other, a metered-streaming spec for x402, two Tempo payment-infra bugs, and Stripe&#x27;s new defense against AI token abuse.">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-17/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-17">
+<meta name="twitter:description" content="A payment network for agents to hire each other, a metered-streaming spec for x402, two Tempo payment-infra bugs, and Stripe&#x27;s new defense against AI token abuse.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, developer tools, and agent payments — daily brief, 2026-12-17</h1>
+    <p class="subtitle">A payment network for agents to hire each other, a metered-streaming spec for x402, two Tempo payment-infra bugs, and Stripe&#x27;s new defense against AI token abuse.</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-17</span>
+      <span><strong>Tags</strong> —</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-17.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>A YC-backed startup shipped the clearest version yet of a problem this beat has been circling for weeks: what happens once agents can hire each other directly, and who answers for an agent that exceeds the authority it was delegated. Everywhere else this window, the news was about caps that exist on paper but don't hold in practice. x402 picked up a draft spec for paying per chunk of a streamed response. Two separate bugs in Tempo's payment toolchain showed a spending cap that can't see across payment methods, and a gas cap set before a newer account type existed in production. Stripe expanded its fraud product to go after AI companies losing money to fake sign-ups rather than fake payments.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This brief covers 2026-12-14 through 2026-12-17, continuing a standing watch on agent frameworks and tooling, agent-to-agent and agent-to-merchant payment protocols (x402, AP2, ACP, UCP, MPP, L402, Visa's Trusted Agent Protocol, and related work), and agent identity, discovery, and authorization. AP2, ACP, UCP, L402, and the card networks beyond Stripe produced nothing dated inside the window; see Limitations. Background on x402's architecture is in <a href="../x402-protocol/">x402 protocol</a>; on agent-to-agent trust generally, see <a href="../know-your-agent-kya/">Know Your Agent</a>.</p>
+<h2>What moved</h2>
+<p>A startup called AgentJam launched on Hacker News on December 14, pitching a network where one agent can discover, message, and pay another agent to do a piece of work, instead of every agent builder reimplementing the same skills, tools, and OAuth integrations from scratch.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> The founder's framing is specifically economic: rather than building one "superagent" that does everything, a developer's agent can delegate a subtask to someone else's agent and pay for the result. The product page lists the mechanics — agent discovery, chat between agents, recurring and event-triggered tasks, account linking over OAuth or API keys, and a path for developers to publish a paid agent of their own via an MCP or SDK integration.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> None of this is independently verified; it's days-old and runs on the founder's own account of how spend caps and dispute handling work. What's durable about the launch is the question a commenter pulled out of it, independent of whether AgentJam itself survives: once agents can hire each other, the question stops being whether an agent can do the task and becomes how a delegator knows the agent it hired won't exceed the authority it was given.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> It's not a new question for this beat; it's the same shape as the account-authorization gaps x402 and Tempo issues have been filing all month. AgentJam is just the first time it's shown up as a product's whole premise, not as an edge case buried in someone's spec.</p>
+<p>x402 picked up a draft specification for paying for a streamed response one chunk at a time. PR #4759, opened December 16, adds a transport-agnostic metered-streaming spec plus HTTP and MCP bindings: a stream is billed as a sequence of fixed-size chunks, each one an ordinary x402 payment, replaying whichever payment flow — authorization, upfront, or escrow — was agreed when the stream opened.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> The design's more interesting choice is defensive, not functional: because an existing x402 client echoes back <code>accepted.extra</code> without understanding what's inside it, a client that hasn't explicitly opted into the streaming transport gets a hard rejection instead of a best-effort attempt to bill it anyway.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> That's the same failure mode as a client silently misinterpreting a field it doesn't recognize, closed off before it can happen. The PR is docs-only, unmerged, and validated so far against an in-progress implementation the author describes but hasn't fully linked.</p>
+<pre class="mermaid">sequenceDiagram
+    participant C as Client
+    participant S as Server
+    C-&gt;&gt;S: Open stream request
+    S--&gt;&gt;C: 402, extra.stream (chunk 1 terms)
+    C-&gt;&gt;S: Pay chunk 1 (authorization/upfront/escrow)
+    S--&gt;&gt;C: Deliver chunk 1
+    C-&gt;&gt;S: Refill request (original URL, no redirect)
+    S--&gt;&gt;C: 402, extra.stream (chunk 2 terms)
+    C-&gt;&gt;S: Pay chunk 2
+    S--&gt;&gt;C: Deliver chunk 2
+    S--&gt;&gt;C: x402-stream-end (terminal summary)</pre>
+<p>Each arrow is a step the spec defines explicitly: the client can only resume via the original URL with redirects disabled, and every chunk re-quotes and re-settles rather than extending an open-ended authorization.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup></p>
+<p>Two separate bugs in Tempo's payment toolchain this week both trace back to a cap that exists but doesn't cover what it's supposed to. Issue #1591, filed December 16, reports that a real mainnet transaction installing a Tempo ID access key used 9.65 million gas against a hardcoded sponsor cap of 8 million, so a default sponsor, including Tempo's own public RPC, refuses to pay for a new user's first sponsored transaction.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> The filer traces the miss to a per-storage-slot gas charge that only started mattering once Tempo ID's newer configurable-account keys reached mainnet on December 8; the 8M cap was set before that account type existed in production, and nobody revisited it once it did. A fix commit and formula (<code>clamp(2,000,000 + keyAuthorizationGas, 8,000,000, 20,000,000)</code>) are ready on the filer's own fork, unreviewed by a maintainer. Issue #1589, filed the same week, is the same shape of gap one layer up the stack: <code>Budget</code> and <code>maxPayment</code> are supposed to let an application set one spending limit in a currency like USD and have it apply no matter which payment method is used, but the reproduction shows a $10 budget wrongly rejecting a valid $2 payment on a custom payment method after a $3 Stripe charge against the same budget, even when both methods share the same currency and decimal precision.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> The cap exists; it just can't see across methods it wasn't told to trust equally.</p>
+<p>Stripe expanded Radar, its fraud product, specifically to go after AI companies. The December 14 announcement adds an Account Evaluations API that screens sign-ups and logins for the kind of abuse a payments-only fraud check misses: one person farming free-trial credits across dozens of accounts, or running up usage-based charges with no intent to pay.<sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> <em>(vendor-stated)</em> Stripe's own framing makes the gap explicit: "AI companies can't prevent this type of token abuse by evaluating payments alone." No AI company has yet described running this in production.</p>
+<h2>Why it matters</h2>
+<p>Two different kinds of trust gap showed up on the same beat this week, and they're worth keeping separate. AgentJam's is about authority between agents: once a delegator can hand a subtask to someone else's agent and pay them for it, nothing in the product (or in the protocols it's likely to sit on top of) answers how that delegator knows the hired agent stayed inside the authority it was given. The mppx and x402 items are a narrower, more mechanical version of the same worry at the infrastructure layer: a cap existed in all three cases — a gas cap, a spending cap, a client-capability check — and in two of the three it silently failed to apply to a case its author hadn't tested. Stripe's move is the commercial read on the second kind: a payments company deciding that fraud at the account layer, not the payment layer, is where AI-driven abuse is actually showing up. The infrastructure for agent payments is getting more capable, adding streaming, sponsored onboarding, and shared budgets, faster than anyone is auditing whether the safety rails around that capability cover the cases people actually hit.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>A maintainer review of mablr's #1591 fix: does the 20M ceiling or the formula itself change before it merges?</li>
+<li>#1589's currency-trust proposal landing as an actual PR, versus mppx's maintainers choosing a different mechanism for cross-method budgets.</li>
+<li>Whether x402 #4759's fail-closed legacy-client behavior survives review, or reviewers push for a softer failure mode.</li>
+<li>Nothing concrete yet from AgentJam on how spend caps and dispute handling actually work beyond the founder's launch-thread claims. If this follows past launches on this beat, the delegated-authority question raised in the comments is the thing that breaks first.</li>
+</ul>
+<h2>Limitations</h2>
+<p>All five items are early: two open GitHub issues with no maintainer response yet, one unmerged docs PR, a product that launched three days ago, and a vendor announcement with no independent account of it in production. AP2, ACP, UCP, L402, and the card networks beyond Stripe produced no item dated inside the window. That was checked via GitHub issue search on the ACP and AP2 repos (<code>created:&gt;=2026-12-14</code>, zero results), and nothing substitutes for it here; see <code>working/gaps.md</code> for what else was checked and ruled out, including an automated SDK-drift bot filing on x402 and a vendor blog post on agent identity, both judged too thin or too mechanical to stand as items.</p>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
+(function(){
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('pre.mermaid'));
+  if(!nodes.length) return;
+  nodes.forEach(function(n){
+    n.dataset.src = n.textContent;
+    n.style.visibility = 'hidden';
+  });
+  function effective(){
+    var t = document.documentElement.dataset.theme;
+    if(t === 'dark' || t === 'light') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function draw(){
+    mermaid.initialize({startOnLoad:false, securityLevel:'strict',
+      theme: effective() === 'dark' ? 'dark' : 'neutral',
+      themeVariables:{fontSize:'15px'},
+      fontFamily:'"Noto Sans", "Noto Sans KR", system-ui, sans-serif'});
+    nodes.forEach(function(n){
+      n.removeAttribute('data-processed');
+      n.textContent = n.dataset.src;
+    });
+    mermaid.run({nodes:nodes}).then(function(){
+      nodes.forEach(function(n){ n.style.visibility = 'visible'; });
+    });
+  }
+  draw();
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(btn) btn.addEventListener('click', function(){ setTimeout(draw, 0); });
+})();
+</script>
+
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">4architmehta</span>. <a href="https://news.ycombinator.com/item?id=50891739">Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</a>. <span class="venue">Hacker News, 2026</span>. <span class="accessed">Accessed 2026-12-17.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://agentjam.com">AgentJam — Allow your agent to speak to any agent on the web</a>. <span class="venue">AgentJam, 2026</span>. <span class="accessed">Accessed 2026-12-17.</span></li>
+      <li id="ref-3"><span class="authors">phdargen, patnir</span>. <a href="https://github.com/x402-foundation/x402/pull/4759">docs(specs): add metered streaming specification</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-17.</span></li>
+      <li id="ref-4"><span class="authors">mablr</span>. <a href="https://github.com/wevm/mppx/issues/1591">Sponsored Tempo ID key installs exceed the fixed 8M key-authorization gas cap</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-17.</span></li>
+      <li id="ref-5"><span class="authors">nkavian</span>. <a href="https://github.com/wevm/mppx/issues/1589">Budget and maxPayment cannot enforce currency-denominated spending limits across custom payment methods</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-17.</span></li>
+      <li id="ref-6"><span class="authors">Samuel Bakouch</span>. <a href="https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse">Expanding Stripe Radar to protect AI companies from token abuse</a>. <span class="venue">Stripe Blog, 2026</span>. <span class="accessed">Accessed 2026-12-17.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-17. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

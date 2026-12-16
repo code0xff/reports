@@ -1,0 +1,7 @@
+# Uncertainties — ai-agent-brief-2026-12-17
+
+- AgentJam's safety claims (spend caps across delegated subtasks, human-reviewed disputes, unbilled failed steps) are vendor-stated and unverified — the product is days old and has no independent security review yet. This could shift quickly: it's the kind of claim that typically gets tested, and found wanting, within weeks of a launch like this.
+- x402's metered-streaming spec (#4759) is a docs-only PR, not merged, validated only against an in-progress TypeScript implementation the filer describes but doesn't link in full. Whether the design survives review (the escrow/upfront/authorization replay model, the `maxChunks: 1` single-payment case) is open.
+- mppx #1591's "ready fix" is a single commit on the filer's own fork, not yet reviewed by a mppx maintainer; the companion fix in tempoxyz/mpp-rs is tracked as a separate, also-unmerged PR (#882). Whether the clamp formula (`clamp(2M + keyAuthorizationGas, 8M, 20M)`) is what ships, versus a different number chosen in review, is unresolved.
+- Stripe's Radar expansion is announced via the company's own blog with no independent customer account of the Account Evaluations API in production yet; its actual false-positive rate and AI-company adoption are unknown outside Stripe.
+- mppx #1589's proposed fix (client-registered trusted asset metadata with case-insensitive currency matching) is a proposal in the issue body, not a submitted PR; the maintainers haven't weighed in on whether that's the direction they'll take.
