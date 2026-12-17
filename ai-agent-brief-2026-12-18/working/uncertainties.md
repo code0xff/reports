@@ -1,0 +1,7 @@
+# Uncertainties — ai-agent-brief-2026-12-18
+
+- x402 streaming (PR #4787): the PR's own description does not mention the `x402-stream-end` terminal-summary field that the spec (#4759) defines. It may be implemented in the diff without being called out in the description — this was not confirmed against the code itself, only against the PR text.
+- x402 Stellar fix (#4796): independently reproduced on testnet by a third party (neqro), which is unusually strong corroboration for a same-day, unreviewed fix — but it is still unreviewed, and the same commenter flagged a second, unresolved blocker (a resource-fee default too low for a smart account's `__check_auth`) that the fix does not address.
+- x402 EIP-8151 (#4741): the diagnosis changed over the course of the issue thread — the filer's initial framing was corrected by another contributor, and the filer agreed with the correction. The root cause as stated here (error-mapping, not a verification gap) is the thread's converged conclusion, not the filer's original claim.
+- mppx (#1595): single-source, from the user who filed it, with the maintainers silent. The severity (how many production custom push methods this affects) is the filer's own assessment, not independently checked.
+- UCP proposals (#1273, #1272): both opened by the same contributor on the same day; "UCP picks up" reflects that proposals were filed, not that they will be adopted — Graduation Criteria on both require a Technical Committee vote that has not happened.

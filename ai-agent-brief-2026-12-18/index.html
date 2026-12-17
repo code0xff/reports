@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, developer tools, and agent payments — daily brief, 2026-12-18 — Deepsearch</title>
+<meta name="description" content="x402&#x27;s streaming spec becomes code a day later, a Stellar facilitator that can&#x27;t recognize a smart account, a signature check that can&#x27;t tell why it failed, and two PSP-grade payment proposals land on UCP.">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-18/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-18">
+<meta property="og:description" content="x402&#x27;s streaming spec becomes code a day later, a Stellar facilitator that can&#x27;t recognize a smart account, a signature check that can&#x27;t tell why it failed, and two PSP-grade payment proposals land on UCP.">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-18/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-18">
+<meta name="twitter:description" content="x402&#x27;s streaming spec becomes code a day later, a Stellar facilitator that can&#x27;t recognize a smart account, a signature check that can&#x27;t tell why it failed, and two PSP-grade payment proposals land on UCP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, developer tools, and agent payments — daily brief, 2026-12-18</h1>
+    <p class="subtitle">x402&#x27;s streaming spec becomes code a day later, a Stellar facilitator that can&#x27;t recognize a smart account, a signature check that can&#x27;t tell why it failed, and two PSP-grade payment proposals land on UCP.</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-18</span>
+      <span><strong>Tags</strong> —</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-18.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>The x402 streaming spec covered here yesterday as an unmerged, docs-only proposal has a reference TypeScript implementation now, submitted as a draft PR less than a day after the spec itself opened for review. Everything else this window is about edge cases that specs and SDKs did not anticipate: a Stellar facilitator that rejects legitimate smart-account payments because it was only ever tested against ordinary wallets, an EVM signature check that approves a payment off-chain and then watches the token contract reject it on-chain, and a credential-expiry grace period in mppx that only mppx's own built-in payment methods get to use. Separately, a Stripe-affiliated contributor opened two proposals on UCP the same day, pushing the protocol's payment-authentication model past 3DS and toward the kind of field-level encryption Visa and Mastercard already require of PSPs.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This brief covers 2026-12-15 through 2026-12-18, continuing a standing watch on agent frameworks and tooling, agent-to-agent and agent-to-merchant payment protocols (x402, AP2, ACP, UCP, MPP, L402, Visa's Trusted Agent Protocol, and related work), and agent identity, discovery, and authorization. AP2 and ACP produced nothing beyond mechanical docs and spec-wording changes this window; see Limitations. Background on x402's architecture is in <a href="../x402-protocol/">x402 protocol</a>; on agent-to-agent trust generally, see <a href="../know-your-agent-kya/">Know Your Agent</a>.</p>
+<h2>What moved</h2>
+<p>x402's metered-streaming spec (the mechanism for billing a streamed HTTP response one chunk at a time, opened as PR #4759 on December 16 and covered here as an unmerged docs proposal) picked up a reference TypeScript implementation the next day. PR #4787, from the same author, adds a transport-agnostic <code>PaymentStreamController</code> and stream registry, supports refills across all three settlement flows the spec allows (authorization, upfront, escrow), and enforces the spec's fail-closed behavior: a client that hasn't opted into the streaming transport gets rejected with <code>streaming_not_supported</code> before verify or settle even runs, instead of risking a silent misbill.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> The PR's own description doesn't mention <code>x402-stream-end</code>, the spec's terminal-summary field for both normal completion and errors, so whether that part is implemented isn't confirmed here.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup><sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> It's still a draft, with no reviews and a Vercel preview blocked pending team authorization. One day passed from spec to code; none yet from code to review.</p>
+<p>A Stellar-specific bug and its fix arrived the same way: filed and patched within hours of each other, by a contributor rather than a maintainer. Issue #4788 reports that x402's Stellar facilitator rejects any payment from a Soroban smart-account payer, because its event-validation loop treats the first contract event that isn't a token transfer as proof the payment is invalid. A smart account's own authorization check, <code>__check_auth</code>, legitimately emits exactly that kind of event before the transfer happens.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> The facilitator was built against ordinary keypair accounts, which never emit anything before the transfer; it never saw a smart account's authorization chatter during testing. The fix in PR #4796, open and unreviewed, skips non-transfer events instead of rejecting on them, while keeping the actual asset check fail-closed so a malicious contract can't supply a fake transfer event of its own.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> A third party reproduced the original bug independently on testnet and confirmed the fix resolves it, unusually strong corroboration for a same-day patch, but flagged a second, separate blocker: a smart account's authorization check costs roughly 242,000 stroops in resource fees, five times the facilitator's default 50,000-stroop cap, so even a correctly-validated smart-account payment can still fail for an unrelated reason.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup></p>
+<p>A subtler version of the same problem showed up on the EVM side. Issue #4741 describes a payer who signed an EIP-3009 <code>transferWithAuthorization</code> with their original key, then migrated their account to EIP-8151's disabled-key state, the mechanism that makes <code>ecrecover</code> return nothing for an account that no longer trusts its old key. The legacy signature still recovers the right address off-chain, so x402's verify step passes it; the token contract then rejects the same signature on-chain at settle, because it checks the account's current state, not what the signature recovers to.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> The filer's first theory was that verify simply wasn't simulating the on-chain call. A contributor corrected that assumption, showing the simulation already runs and catches the mismatch, but that x402's error mapping collapses the token's specific on-chain revert into the same generic <code>invalid_exact_evm_signature</code> code used for an ordinary bad signature. The real gap isn't detection; it's that the error a developer sees never distinguishes "your signature is wrong" from "your account moved on without this key." Retrying with the same key, the obvious fix for the first case, can't work for the second.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup></p>
+<pre class="mermaid">sequenceDiagram
+    participant P as Payer (migrated to EIP-8151)
+    participant F as x402 Facilitator
+    participant T as Token Contract
+    P-&gt;&gt;F: transferWithAuthorization (signed with legacy key)
+    F-&gt;&gt;F: ecrecover(signature) -&gt; payer address (valid off-chain)
+    F--&gt;&gt;P: verify: accepted
+    F-&gt;&gt;T: settle: submit transfer
+    T--&gt;&gt;F: revert: legacy key disabled
+    F--&gt;&gt;P: invalid_exact_evm_signature (same code as a bad signature)</pre>
+<p>The diagram's point is the last arrow: the contract's revert carries the real reason, but the facilitator discards it before the payer ever sees it.</p>
+<p>mppx hit the same shape of gap from a different angle. Issue #1595 reports that mppx's grace period for a credential that arrives just after its payment challenge expires — letting a late-but-already-paid settlement still go through — is wired internally only for mppx's own built-in methods, like <code>tempo.charge</code>. A third-party developer's custom "push" method, where the payer broadcasts a transaction and then presents its hash, has no way to opt in: the credential gets rejected, the server issues a fresh challenge, and the original payment sits unsettled until someone redeems it by hand.<sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> No maintainer has responded yet.</p>
+<p>Away from the bug reports, UCP picked up two proposals pushing its payment model toward what PSPs already have to support. Both were opened the same day by the same Stripe-affiliated contributor. #1273 proposes one generic "buyer action" type covering the authentication steps UCP's spec doesn't name today, among them wallet account linking, CVC re-entry, CAPTCHAs, and SMS verification, instead of each payment provider writing its own one-off extension for each.<sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup> #1272 proposes an optional encrypted envelope for the credential sent to UCP's tokenization endpoint, so a platform's own systems never see a raw card number in the clear, citing the same field-level encryption that Visa and Mastercard already require of card networks.<sup class="footnote-ref"><a href="#ref-8" id="cite-8">[8]</a></sup> An external reviewer from Adyen raised one structural objection, that the schema should keep plain and encrypted credentials mutually exclusive rather than allowing both, and flagged replay protection as something the current draft defers rather than solves. Neither proposal has a Technical Committee vote recorded yet. <em>(early signal)</em></p>
+<h2>Why it matters</h2>
+<p>Three bugs, three different protocols, one shape: a check built against the case the team actually tested stopped working the moment someone built something the team hadn't tested against. A new account type on Stellar, a new key-revocation standard on EVM, a payment method mppx's own authors didn't write. Each is a different team's blind spot, which is the point: this is what happens when a protocol's conformance surface grows faster than its test matrix, across three separate codebases run by three separate groups. The streaming implementation landing a day after its own spec is the other half of the same story. This beat's protocols are shipping capability at a pace where the edge-case audit is now consistently behind the capability itself, and not as a one-off lag. UCP's two proposals show the same pressure moving more slowly: PSP-grade requirements arriving at a protocol that's still deciding how to express them, rather than a bug that already shipped.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>A review on #4787 before another streaming feature lands on top of it, and confirmation that <code>x402-stream-end</code> is actually in the diff.</li>
+<li>The Stellar facilitator's resource-fee cap: fixing the event-validation bug in #4796 doesn't fix the 50,000-stroop default that still blocks a correctly-validated smart-account payment.</li>
+<li>A distinct x402 error code for a migrated EIP-8151 payer, versus the fix staying a workaround buried in a contributor's test harness.</li>
+<li>A public hook for custom-method credential grace in mppx, the minimum fix #1595's filer proposed, versus every third-party method having to reimplement it alone.</li>
+<li>Whether UCP's Technical Committee votes on #1273 or #1272 at all, or whether PSP-driven proposals stall the way earlier ones on this beat have.</li>
+</ul>
+<h2>Limitations</h2>
+<p>AP2's only activity in the window was a docs-only PR regenerating example text (#422); ACP's was a single optional field added to its error schema (#344/#345). Both were judged too mechanical to stand as items. A Verge feature on bank liability for AI agents, dated December 17, could not be verified directly — the fetch was blocked at the host level, and the secondary coverage found instead describes a story that appears to have broken in mid-November, not inside this window — so it was left out rather than cited at a remove; see <code>working/gaps.md</code>. None of the five items here has reached resolution: two are unreviewed draft PRs, one is an open issue with no proposed fix at all, and two are proposals with no committee vote. This brief reports what opened this window, not what closed.</p>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
+(function(){
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('pre.mermaid'));
+  if(!nodes.length) return;
+  nodes.forEach(function(n){
+    n.dataset.src = n.textContent;
+    n.style.visibility = 'hidden';
+  });
+  function effective(){
+    var t = document.documentElement.dataset.theme;
+    if(t === 'dark' || t === 'light') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function draw(){
+    mermaid.initialize({startOnLoad:false, securityLevel:'strict',
+      theme: effective() === 'dark' ? 'dark' : 'neutral',
+      themeVariables:{fontSize:'15px'},
+      fontFamily:'"Noto Sans", "Noto Sans KR", system-ui, sans-serif'});
+    nodes.forEach(function(n){
+      n.removeAttribute('data-processed');
+      n.textContent = n.dataset.src;
+    });
+    mermaid.run({nodes:nodes}).then(function(){
+      nodes.forEach(function(n){ n.style.visibility = 'visible'; });
+    });
+  }
+  draw();
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(btn) btn.addEventListener('click', function(){ setTimeout(draw, 0); });
+})();
+</script>
+
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">phdargen</span>. <a href="https://github.com/x402-foundation/x402/pull/4787">feat(ts): implement metered x402 HTTP streaming</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-18.</span></li>
+      <li id="ref-2"><span class="authors">phdargen, patnir</span>. <a href="https://github.com/x402-foundation/x402/pull/4759">docs(specs): metered streaming — transport-agnostic spec plus HTTP and MCP bindings</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-18.</span></li>
+      <li id="ref-3"><span class="authors">mxn-11</span>. <a href="https://github.com/x402-foundation/x402/issues/4788">[stellar] Facilitator verify rejects smart-account payers: validateSimulationEvents returns event_not_transfer on first non-transfer event</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-18.</span></li>
+      <li id="ref-4"><span class="authors">mxn-11</span>. <a href="https://github.com/x402-foundation/x402/pull/4796">fix(stellar): accept smart-account payers in facilitator event validation</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-18.</span></li>
+      <li id="ref-5"><span class="authors">siriusthemaster, minia2auk</span>. <a href="https://github.com/x402-foundation/x402/issues/4741">EIP-8151: pre-migration EIP-3009 authorizations can verify off chain and fail at settle</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-18.</span></li>
+      <li id="ref-6"><span class="authors">IkerAlus</span>. <a href="https://github.com/wevm/mppx/issues/1595">Custom push methods cannot accept a Credential presented after expires: the expiry grace is internal</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-18.</span></li>
+      <li id="ref-7"><span class="authors">reidk-stripe</span>. <a href="https://github.com/Universal-Commerce-Protocol/ucp/issues/1273">[Proposal]: Generic Buyer Action for Payments</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-18.</span></li>
+      <li id="ref-8"><span class="authors">reidk-stripe, jose-adyen</span>. <a href="https://github.com/Universal-Commerce-Protocol/ucp/issues/1272">[Proposal]: Field-Level Encryption and Payment Tokenization</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">Accessed 2026-12-18.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-18. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

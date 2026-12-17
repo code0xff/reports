@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 에이전트, 개발자 도구, 에이전트 결제 — 데일리 브리프, 2026-12-18 — Deepsearch</title>
+<meta name="description" content="하루 만에 코드가 된 x402의 스트리밍 사양, 스마트 계정을 알아보지 못하는 스텔라 결제 검증기, 실패 이유를 구분하지 못하는 서명 검증, 그리고 UCP에 올라온 PSP급 결제 제안 두 건.">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-18/ko/">
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="alternate" hreflang="ko" href="./index.html">
+<link rel="alternate" hreflang="x-default" href="../index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI 에이전트, 개발자 도구, 에이전트 결제 — 데일리 브리프, 2026-12-18">
+<meta property="og:description" content="하루 만에 코드가 된 x402의 스트리밍 사양, 스마트 계정을 알아보지 못하는 스텔라 결제 검증기, 실패 이유를 구분하지 못하는 서명 검증, 그리고 UCP에 올라온 PSP급 결제 제안 두 건.">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-18/ko/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI 에이전트, 개발자 도구, 에이전트 결제 — 데일리 브리프, 2026-12-18">
+<meta name="twitter:description" content="하루 만에 코드가 된 x402의 스트리밍 사양, 스마트 계정을 알아보지 못하는 스텔라 결제 검증기, 실패 이유를 구분하지 못하는 서명 검증, 그리고 UCP에 올라온 PSP급 결제 제안 두 건.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../../ko/index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="../index.html" hreflang="en">English</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="GitHub에서 Deepsearch 보기" title="GitHub에서 Deepsearch 보기">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="테마 전환" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../../ko/index.html">← 리포트 목록</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch 리포트</div>
+    <h1>AI 에이전트, 개발자 도구, 에이전트 결제 — 데일리 브리프, 2026-12-18</h1>
+    <p class="subtitle">하루 만에 코드가 된 x402의 스트리밍 사양, 스마트 계정을 알아보지 못하는 스텔라 결제 검증기, 실패 이유를 구분하지 못하는 서명 검증, 그리고 UCP에 올라온 PSP급 결제 제안 두 건.</p>
+    <div class="meta">
+      <span><strong>발행일</strong> 2026-12-18</span>
+      <span><strong>태그</strong> —</span>
+      <span><strong>상태</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-18.html">HTML 다운로드</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>초록</h2>
+    <p>어제 이 브리프에서 미병합 문서 전용 제안으로 다뤘던 x402 스트리밍 사양이, 사양 PR이 리뷰에 올라간 지 채 하루도 지나지 않아 TypeScript 참조 구현을 갖췄다. 이번 주기의 나머지 소식은 모두 사양과 SDK가 예상하지 못한 예외 상황에 관한 것이다. 스텔라 결제 검증기는 일반 지갑만 테스트했다는 이유로 정상적인 스마트 계정 결제를 거부하고, EVM 서명 검증은 체인 밖에서는 결제를 승인해 놓고 토큰 컨트랙트가 체인 위에서 그걸 되돌리는 걸 지켜만 본다. mppx의 자격증명 만료 유예 기능은 mppx 자체 내장 결제 수단만 쓸 수 있다. 별도로, 스트라이프 소속으로 보이는 한 기여자가 같은 날 UCP에 제안 두 건을 올려, 프로토콜의 결제 인증 모델을 3DS 너머로, 비자와 마스터카드가 이미 PSP에 요구하는 수준의 필드 단위 암호화 쪽으로 밀어붙이고 있다.</p>
+  </section>
+
+  <main class="body">
+<h2>서론</h2>
+<p>이 브리프는 2026년 12월 15일부터 12월 18일까지를 다루며, 에이전트 프레임워크와 개발 도구, 에이전트 간·에이전트-가맹점 간 결제 프로토콜(x402, AP2, ACP, UCP, MPP, L402, 비자의 신뢰받는 에이전트 프로토콜 등), 그리고 에이전트 신원·발견·인가라는 상시 관찰 주제를 이어간다. AP2와 ACP는 이번 기간 기계적인 문서·사양 문구 수정 외에는 특별한 움직임이 없었다. 자세한 내용은 한계 항목을 참고하라. x402 아키텍처 배경은 <a href="../x402-protocol/">x402 프로토콜</a>에, 에이전트 간 신뢰 일반에 관해서는 <a href="../know-your-agent-kya/">Know Your Agent</a>에 정리되어 있다.</p>
+<h2>무엇이 움직였나</h2>
+<p>스트리밍되는 HTTP 응답을 청크 단위로 과금하는 메커니즘인 x402의 메터드 스트리밍 사양(12월 16일 PR #4759로 열려 이 브리프에서 미병합 문서 제안으로 다룬 바 있다)이, 하루 만에 TypeScript 참조 구현을 받았다. 같은 작성자가 올린 PR #4787은 전송 방식에 중립적인 <code>PaymentStreamController</code>와 스트림 레지스트리를 추가하고, 사양이 허용하는 세 가지 결제 방식(사전 승인, 선지급, 에스크로) 전부에서 리필을 지원하며, 사양의 실패 시 차단 동작을 그대로 구현한다. 스트리밍 전송을 명시적으로 선택하지 않은 클라이언트는 조용히 잘못 과금되는 대신 검증이나 정산 단계에 들어가기도 전에 <code>streaming_not_supported</code>로 거부된다.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> 다만 PR 설명 자체에는 사양이 정의한 종료 요약 필드인 <code>x402-stream-end</code>에 대한 언급이 없어, 그 부분이 실제로 구현됐는지는 여기서 확인되지 않는다.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup><sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> 아직 초안 단계이고 리뷰는 전무하며, Vercel 미리보기도 팀 승인 대기로 막혀 있다. 사양에서 코드까지는 하루가 걸렸고, 코드에서 리뷰까지는 아직 하루도 지나지 않았다.</p>
+<p>스텔라 쪽에서는 버그와 수정이 같은 방식으로, 몇 시간 간격을 두고 메인테이너가 아닌 일반 기여자 손에서 나왔다. 이슈 #4788은 x402의 스텔라 결제 검증기가 소로반 스마트 계정에서 온 결제를 전부 거부한다고 보고한다. 원인은 이벤트 검증 루프가 토큰 전송이 아닌 첫 번째 컨트랙트 이벤트를 결제가 무효하다는 증거로 취급하기 때문이다. 스마트 계정 자체의 인증 검사인 <code>__check_auth</code>는 전송이 일어나기 전에 바로 그런 종류의 이벤트를 정상적으로 발생시킨다.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> 이 검증기는 애초에 일반 키페어 계정만 상대로 만들어졌고, 그런 계정은 전송 전에 아무것도 내보내지 않기 때문에 테스트 중에 스마트 계정의 인증 잡음을 본 적이 없었다. PR #4796의 수정안은 아직 열려 있고 리뷰도 받지 않았는데, 전송이 아닌 이벤트는 건너뛰도록 바꾸는 동시에 실제 자산 검사는 실패 시 차단 상태로 유지해 악성 컨트랙트가 가짜 전송 이벤트를 끼워 넣지 못하게 한다.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> 제3자가 테스트넷에서 원래 버그를 독립적으로 재현하고 수정안이 이를 해결함을 확인했다. 당일 수정치고는 이례적으로 강한 교차 검증이다. 다만 이 제3자는 별개의 걸림돌도 지적했다. 스마트 계정의 인증 검사는 리소스 수수료로 약 242,000스트룹을 쓰는데, 이는 검증기 기본 상한인 50,000스트룹의 다섯 배라서, 이벤트 검증을 제대로 통과한 스마트 계정 결제도 전혀 다른 이유로 또 막힐 수 있다.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup></p>
+<p>EVM 쪽에서는 같은 문제가 더 미묘한 형태로 드러났다. 이슈 #4741은 원래 키로 EIP-3009 <code>transferWithAuthorization</code>에 서명한 뒤 계정을 EIP-8151의 키 비활성화 상태로 이전한 결제자를 다룬다. EIP-8151은 더 이상 예전 키를 신뢰하지 않는 계정에 대해 <code>ecrecover</code>가 아무 값도 돌려주지 않게 만드는 메커니즘이다. 옛 서명은 체인 밖에서는 여전히 올바른 주소로 복원되기 때문에 x402의 검증 단계를 통과하지만, 토큰 컨트랙트는 정산 시점에 같은 서명을 체인 위에서 거부한다. 서명이 복원하는 주소가 아니라 계정의 현재 상태를 확인하기 때문이다.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> 제보자의 첫 추정은 검증 단계가 체인 상 호출을 시뮬레이션하지 않는다는 것이었다. 다른 기여자가 이 추정을 바로잡았다. 시뮬레이션은 이미 실행되어 불일치를 잡아내고 있었고, 문제는 x402의 오류 매핑이 토큰의 구체적인 온체인 되돌림을 일반적인 잘못된 서명과 같은 <code>invalid_exact_evm_signature</code> 코드로 뭉개버린다는 데 있었다. 진짜 공백은 탐지가 아니라, 개발자가 보는 오류가 "서명이 틀렸다"와 "이 키로는 더 이상 계정에 접근할 수 없다"를 구분해 주지 않는다는 점이다. 첫 번째 경우라면 당연한 해법인 같은 키로 재시도하기는, 두 번째 경우에는 통하지 않는다.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup></p>
+<pre class="mermaid">sequenceDiagram
+    participant P as 결제자 (EIP-8151로 이전함)
+    participant F as x402 결제 검증기
+    participant T as 토큰 컨트랙트
+    P-&gt;&gt;F: transferWithAuthorization (옛 키로 서명)
+    F-&gt;&gt;F: ecrecover(서명) -&gt; 결제자 주소 (체인 밖에서는 유효)
+    F--&gt;&gt;P: 검증: 승인
+    F-&gt;&gt;T: 정산: 전송 제출
+    T--&gt;&gt;F: 되돌림: 옛 키 비활성화됨
+    F--&gt;&gt;P: invalid_exact_evm_signature (잘못된 서명과 같은 코드)</pre>
+<p>이 다이어그램이 보여주는 요점은 마지막 화살표다. 컨트랙트의 되돌림에는 진짜 이유가 담겨 있지만, 결제자에게 전달되기 전에 검증기가 그걸 버린다.</p>
+<p>mppx에서도 같은 모양의 공백이 다른 각도에서 드러났다. 이슈 #1595는 결제 챌린지가 만료된 직후 도착한 자격증명을 봐주는 유예 기능, 즉 이미 결제는 끝났지만 조금 늦게 도착한 정산을 통과시키는 메커니즘이 <code>tempo.charge</code> 같은 mppx 자체 내장 결제 수단에만 내부적으로 연결돼 있다고 보고한다. 결제자가 트랜잭션을 전파한 뒤 그 해시를 제시하는 방식의 제3자 "푸시" 결제 수단은 이 기능을 쓸 방법이 없다. 자격증명은 거부되고 서버는 새 챌린지를 발급하며, 원래 결제는 누군가 수동으로 되찾아 줄 때까지 정산되지 않은 채 남는다.<sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> 아직 메인테이너의 반응은 없다.</p>
+<p>버그 보고를 벗어나, UCP는 PSP가 이미 지원해야 하는 수준으로 결제 모델을 끌어올리려는 제안 두 건을 받았다. 두 제안 모두 같은 날 같은 스트라이프 소속 기여자가 올렸다. #1273은 오늘날 UCP 사양이 이름 붙이지 않은 인증 단계들, 이를테면 지갑 계정 연결, CVC 재입력, 캡차, 문자 인증 코드 등을 각 결제 제공자가 매번 독자적인 확장으로 따로 구현하는 대신 하나의 범용 "구매자 액션" 타입으로 묶자고 제안한다.<sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup> #1272는 UCP의 토큰화 엔드포인트로 보내는 자격증명에 선택적 암호화 봉투를 씌워, 플랫폼 자체 시스템이 평문 카드번호를 아예 보지 못하게 하자는 제안으로, 비자와 마스터카드가 이미 카드 네트워크에 요구하는 것과 같은 필드 단위 암호화를 근거로 든다.<sup class="footnote-ref"><a href="#ref-8" id="cite-8">[8]</a></sup> 어드옌 소속의 외부 검토자는 평문 자격증명과 암호화된 자격증명이 동시에 허용되지 않도록 스키마를 짜야 한다는 구조적 이의를 제기했고, 재전송 방지를 현재 초안이 미뤄둔 과제로 지적했다. 두 제안 모두 아직 기술위원회 표결 기록은 없다. <em>(초기 신호)</em></p>
+<h2>왜 중요한가</h2>
+<p>버그 세 건, 프로토콜 세 개, 모양은 하나다. 팀이 실제로 테스트한 경우에 맞춰 만든 검사가, 누군가 팀이 테스트하지 않은 무언가를 만들자마자 작동을 멈췄다. 스텔라의 새 계정 유형, EVM의 새 키 폐기 표준, mppx 작성자들이 만들지 않은 결제 수단, 각각이 서로 다른 팀의 사각지대라는 사실 자체가 핵심이다. 프로토콜의 적합성 범위가 테스트 매트릭스보다 빨리 커질 때, 그것도 서로 다른 세 팀이 운영하는 서로 다른 세 코드베이스에서 동시에 벌어지는 일이 바로 이것이다. 스트리밍 구현이 사양보다 하루 늦게 따라붙은 것은 같은 이야기의 다른 절반이다. 이 분야의 프로토콜들은 일회성 지연이 아니라 꾸준히, 역량 자체보다 예외 상황 점검이 뒤처지는 속도로 기능을 내놓고 있다. UCP의 제안 두 건은 같은 압력이 더 천천히 움직이는 모습이다. 이미 터진 버그가 아니라, PSP급 요구 사항이 아직 표현 방식조차 정하지 못한 프로토콜에 도착한 경우다.</p>
+<h2>지켜볼 신호</h2>
+<ul>
+<li>다른 스트리밍 기능이 얹히기 전에 #4787이 리뷰를 받을지, <code>x402-stream-end</code>가 실제로 diff에 들어 있는지가 확인될지.</li>
+<li>스텔라 결제 검증기의 리소스 수수료 상한. #4796이 이벤트 검증 버그를 고쳐도, 제대로 검증된 스마트 계정 결제를 여전히 막는 50,000스트룹 기본값은 그대로다.</li>
+<li>이전을 마친 EIP-8151 결제자를 위한 별도 오류 코드가 x402에 추가될지, 아니면 수정이 한 기여자의 테스트 하네스 속 임시방편으로만 남을지.</li>
+<li>커스텀 결제 수단용 자격증명 유예를 위한 공개 훅, 즉 #1595 제보자가 제안한 최소한의 해법이 mppx에 들어갈지, 아니면 제3자 결제 수단마다 각자 다시 구현해야 할지.</li>
+<li>UCP 기술위원회가 #1273이나 #1272에 대해 표결할지 여부, 이 분야에서 앞서 올라온 제안들이 멈춰 섰던 것과 같은 길을 밟을지.</li>
+</ul>
+<h2>한계</h2>
+<p>AP2는 이번 기간 동안 예시 문구를 재생성하는 문서 전용 PR(#422) 외에 활동이 없었고, ACP는 오류 스키마에 선택적 필드 하나(#344/#345)를 추가한 것이 전부였다. 둘 다 항목으로 다루기에는 지나치게 기계적이라고 판단했다. 12월 17일자로 나온 더 버지의 은행-에이전트 결제 책임 관련 기사는 직접 검증하지 못했다. 호스트 차단으로 가져오기 자체가 막혔고, 대신 찾은 2차 보도는 이번 기간이 아니라 11월 중순에 이미 터진 이야기를 다루는 것으로 보인다. 그래서 간접 인용 대신 아예 빼기로 했다. 자세한 내용은 <code>working/gaps.md</code>를 참고하라. 이번 브리프에 실린 다섯 항목 중 결론이 난 것은 하나도 없다. 둘은 리뷰 전 초안 PR이고, 하나는 수정안조차 없는 열린 이슈이며, 둘은 위원회 표결이 없는 제안이다. 이 브리프는 이번 기간에 닫힌 일이 아니라 열린 일을 보고한다.</p>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
+(function(){
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('pre.mermaid'));
+  if(!nodes.length) return;
+  nodes.forEach(function(n){
+    n.dataset.src = n.textContent;
+    n.style.visibility = 'hidden';
+  });
+  function effective(){
+    var t = document.documentElement.dataset.theme;
+    if(t === 'dark' || t === 'light') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function draw(){
+    mermaid.initialize({startOnLoad:false, securityLevel:'strict',
+      theme: effective() === 'dark' ? 'dark' : 'neutral',
+      themeVariables:{fontSize:'15px'},
+      fontFamily:'"Noto Sans", "Noto Sans KR", system-ui, sans-serif'});
+    nodes.forEach(function(n){
+      n.removeAttribute('data-processed');
+      n.textContent = n.dataset.src;
+    });
+    mermaid.run({nodes:nodes}).then(function(){
+      nodes.forEach(function(n){ n.style.visibility = 'visible'; });
+    });
+  }
+  draw();
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(btn) btn.addEventListener('click', function(){ setTimeout(draw, 0); });
+})();
+</script>
+
+  </main>
+
+  <section class="references">
+    <h2>참고문헌</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">phdargen</span>. <a href="https://github.com/x402-foundation/x402/pull/4787">feat(ts): implement metered x402 HTTP streaming</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">접근일 2026-12-18.</span></li>
+      <li id="ref-2"><span class="authors">phdargen, patnir</span>. <a href="https://github.com/x402-foundation/x402/pull/4759">docs(specs): metered streaming — transport-agnostic spec plus HTTP and MCP bindings</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">접근일 2026-12-18.</span></li>
+      <li id="ref-3"><span class="authors">mxn-11</span>. <a href="https://github.com/x402-foundation/x402/issues/4788">[stellar] Facilitator verify rejects smart-account payers: validateSimulationEvents returns event_not_transfer on first non-transfer event</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">접근일 2026-12-18.</span></li>
+      <li id="ref-4"><span class="authors">mxn-11</span>. <a href="https://github.com/x402-foundation/x402/pull/4796">fix(stellar): accept smart-account payers in facilitator event validation</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">접근일 2026-12-18.</span></li>
+      <li id="ref-5"><span class="authors">siriusthemaster, minia2auk</span>. <a href="https://github.com/x402-foundation/x402/issues/4741">EIP-8151: pre-migration EIP-3009 authorizations can verify off chain and fail at settle</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">접근일 2026-12-18.</span></li>
+      <li id="ref-6"><span class="authors">IkerAlus</span>. <a href="https://github.com/wevm/mppx/issues/1595">Custom push methods cannot accept a Credential presented after expires: the expiry grace is internal</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">접근일 2026-12-18.</span></li>
+      <li id="ref-7"><span class="authors">reidk-stripe</span>. <a href="https://github.com/Universal-Commerce-Protocol/ucp/issues/1273">[Proposal]: Generic Buyer Action for Payments</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">접근일 2026-12-18.</span></li>
+      <li id="ref-8"><span class="authors">reidk-stripe, jose-adyen</span>. <a href="https://github.com/Universal-Commerce-Protocol/ucp/issues/1272">[Proposal]: Field-Level Encryption and Payment Tokenization</a>. <span class="venue">GitHub, 2026</span>. <span class="accessed">접근일 2026-12-18.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Deepsearch 하네스로 생성된 리포트. 모든 출처는 2026-12-18 또는 그 이전에 확인되었습니다. 중간 산출물(아웃라인, 주장, 출처, 비평)은 이 리포트와 함께 저장소에 보존됩니다.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
