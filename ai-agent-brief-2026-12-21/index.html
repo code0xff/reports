@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents and agent payments — daily brief, 2026-12-21 — Deepsearch</title>
+<meta name="description" content="Settlement rails ship fast; the catalogue that&#x27;s supposed to make them auditable still can&#x27;t explain itself.">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-21/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents and agent payments — daily brief, 2026-12-21">
+<meta property="og:description" content="Settlement rails ship fast; the catalogue that&#x27;s supposed to make them auditable still can&#x27;t explain itself.">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-21/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents and agent payments — daily brief, 2026-12-21">
+<meta name="twitter:description" content="Settlement rails ship fast; the catalogue that&#x27;s supposed to make them auditable still can&#x27;t explain itself.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents and agent payments — daily brief, 2026-12-21</h1>
+    <p class="subtitle">Settlement rails ship fast; the catalogue that&#x27;s supposed to make them auditable still can&#x27;t explain itself.</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-21</span>
+      <span><strong>Tags</strong> ai-agents, agent-payments, x402, stripe, sui</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-21.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>A Bazaar listing bug that had sat unexplained since December 11 got a real answer this week, and the answer undercuts the thing itself: a facilitator fixed one bug that was silently dropping a payment extension from its own header, then found that its own operator can't tell whether a resource gets listed because nobody who runs the catalogue will say what decides it. Meanwhile the settlement side of the beat kept shipping. Stripe is testing a cut for agents that drive a sale, and Sui opened an onchain-enforced spending grant to the public on mainnet. Money moves faster than proof does.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This brief covers 2026-12-18 through 2026-12-21, continuing a standing watch on agent frameworks and tooling, agent-to-agent and agent-to-merchant payment protocols (x402, AP2, ACP, UCP, MPP, L402, Visa's Trusted Agent Protocol, and related work), and agent identity, discovery, and authorization. Background on x402's architecture is in <a href="../x402-protocol/">x402 protocol</a>; on agent-to-agent trust generally, see <a href="../know-your-agent-kya/">Know Your Agent</a>; on card-network agent rails, see <a href="../visa-mastercard-ai-agent/">Visa and Mastercard's AI agent push</a>.</p>
+<h2>What moved</h2>
+<p>The x402 Bazaar's missing-listings problem, open since December 11 and still unresolved as of Tuesday's brief, got real movement this week, in two directions at once.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> A contributor had already shown that the facilitator's <code>PAYMENT-REQUIRED</code> header was missing the <code>extensions.bazaar</code> field the Bazaar reads for discovery, even though the JSON body carried it. The facilitator's operator confirmed it Thursday: since December 16, the header had been compacted to stay under an 8 KB line limit that some HTTP clients choke on, and the compaction dropped the extensions field along with some descriptive text. That's fixed now, deployed as v0.30.78, with the header carrying the extension verbatim. It closes one real cause. It does not close the bug. A second seller reported the same symptom on two unrelated, parameterized routes, and when the facilitator operator compared timestamps, a pattern emerged: a paid route gets an unsigned, unauthenticated follow-up request 60–360 milliseconds after settlement, and whatever decides whether that follow-up succeeds also decides whether the route gets catalogued. Before a configuration change on the seller's end, those follow-ups came back 400 and the routes stayed off the catalogue; after the change, they came back 402 and every route appeared within about 58 milliseconds. Nobody involved can say who sends that request. "Our logs don't identify the caller, so the validator part stays a hypothesis from our side," the operator wrote. The facilitator that actually runs the Bazaar hasn't shown up in the thread at all.</p>
+<pre class="mermaid">sequenceDiagram
+    participant A as Agent
+    participant S as Seller&#x27;s server
+    participant X as Unidentified caller
+    participant B as Bazaar catalogue
+    A-&gt;&gt;S: Paid request, settles
+    Note over S: Before Dec 20 fix
+    X-&gt;&gt;S: Unsigned follow-up, ~60-360ms later
+    S--&gt;&gt;X: 400 (missing input)
+    S--xB: Route never listed
+    Note over S: After Dec 20 fix
+    X-&gt;&gt;S: Unsigned follow-up, ~60-360ms later
+    S--&gt;&gt;X: 402 (valid offer)
+    S-&gt;&gt;B: Route listed, ~58ms later</pre>
+<p>The caption is the finding itself: nobody in the thread can name who sends the unsigned follow-up, but whatever it is, its answer decides whether the catalogue ever learns the resource exists, not the agent's settlement.</p>
+<p>Stripe is testing a way for an AI shopping agent to take a cut of the purchases it drives, The Information reported Thursday.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup><sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> The mechanic is a referral-fee field on Stripe's existing Shared Payment Token: an agent or marketplace attaches a percentage, 0 to 50 with two decimal places, and the fee gets split off at settlement.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> A merchant has to agree to the fee before an agent can buy from them — Stripe isn't inserting itself as a toll on existing agent checkouts, it's building the plumbing for agents to be paid a commission the way an affiliate is. The feature is private preview only, with no named merchants and no public rollout date, and refunding or disputing the underlying purchase does not reverse the fee Stripe already paid out. If an agent's recommendation turns out to be wrong, unwinding that payment is on the parties involved, not automatic.</p>
+<p>Sui's Agent Payments moved from an invite-gated feature to an open mainnet beta this week, and the interesting part isn't the chain, it's the trust model.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> Instead of an agent asking for approval on every purchase, an owner funds a shared pool and grants an agent scoped access to it: which services it can buy from, a total budget, a per-payment cap, and an expiry, all enforced onchain at settlement and revocable at any time.<sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> The product runs on both MPP and x402 rather than a Sui-only rail. No signup is required to try it, and Sui's own page gives no date or service count — the "50+ services" figure comes only from crypto trade press, not from Sui.</p>
+<h2>Why it matters</h2>
+<p>Put the three side by side and a line splits them. Stripe's fee split and Sui's spending grant are both ways of moving money with less friction, and both shipped as working features this week, one gated to private preview, one opened to the public. The Bazaar bug is the opposite kind of thing: it's not about moving money, it's about whether anyone outside the transaction can tell what happened to it, and even the operator closest to the problem can't answer that without data nobody will hand over. A <code>payTo</code> field and a catalogue entry carry the same kind of question, does this say what it claims, and this week's evidence is that the industry is answering it for payment rails faster than for the directories meant to make those rails discoverable and auditable. Sui's pitch of "set a grant once, enforced onchain" quietly depends on the same kind of discoverability: an agent that discovers services through a catalogue inherits whatever blind spots that catalogue has, onchain enforcement or not.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>Whether the CDP facilitator operating the Bazaar ever joins the #4824 thread to confirm or rule out the post-settlement-follow-up theory, or whether it ages into the backlog the way #4824 almost did before this week.</li>
+<li>A named merchant or publicly disclosed fee range for Stripe's referral-fee test, versus it staying a private-preview rumor into next quarter.</li>
+<li>Independent, non-Sui confirmation that an agent has actually spent from a Sui Agent Payments grant in production, plus a firm service count from Sui itself instead of trade coverage.</li>
+<li>UCP's #1287 thread (the post-quantum gap in its credential-encryption proposal) and wg-identity's unreviewed outside submission (#71) both carried over from last week's brief with no further movement — worth checking again next cycle before calling either stalled.</li>
+</ul>
+<h2>Limitations</h2>
+<p>The x402 Bazaar bug is an ongoing GitHub thread, not a resolved incident; this brief reports the state of the investigation as of December 20, which may have moved again by publication. Stripe has not confirmed its referral-fee test directly — the only reporting is The Information's article, read through secondary coverage, plus Stripe's own documentation of the underlying mechanism it would use. Sui's "50+ services" figure and exact launch date come from trade press, not Sui's own product page, which carries neither. AP2's mandate-lifecycle issues and UCP's identity-scope discussion continued without maintainer response this window and are not re-reported here as "what moved."</p>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
+(function(){
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('pre.mermaid'));
+  if(!nodes.length) return;
+  nodes.forEach(function(n){
+    n.dataset.src = n.textContent;
+    n.style.visibility = 'hidden';
+  });
+  function effective(){
+    var t = document.documentElement.dataset.theme;
+    if(t === 'dark' || t === 'light') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function draw(){
+    mermaid.initialize({startOnLoad:false, securityLevel:'strict',
+      theme: effective() === 'dark' ? 'dark' : 'neutral',
+      themeVariables:{fontSize:'15px'},
+      fontFamily:'"Noto Sans", "Noto Sans KR", system-ui, sans-serif'});
+    nodes.forEach(function(n){
+      n.removeAttribute('data-processed');
+      n.textContent = n.dataset.src;
+    });
+    mermaid.run({nodes:nodes}).then(function(){
+      nodes.forEach(function(n){ n.style.visibility = 'visible'; });
+    });
+  }
+  draw();
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(btn) btn.addEventListener('click', function(){ setTimeout(draw, 0); });
+})();
+</script>
+
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://github.com/x402-foundation/x402/issues/4824#issuecomment-7872358231">x402 issue #4824 — header/body split identified and fixed</a>. <span class="venue">GitHub (x402-foundation/x402), 2026</span>. <span class="accessed">Accessed 2026-12-21.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions">Stripe Tests a Way for Shopping Agents to Earn Commissions</a>. <span class="venue">The Information, 2026</span>. <span class="accessed">Accessed 2026-12-21.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://www.emarketer.com/content/stripe-ai-shopping-agents-referral-fees-agentic-commerce-retailers">Stripe tests referral fees that let AI shopping agents earn a cut of the sales they drive</a>. <span class="venue">eMarketer, 2026</span>. <span class="accessed">Accessed 2026-12-21.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees">Collect referral fees with shared payment tokens</a>. <span class="venue">Stripe Docs, 2026</span>. <span class="accessed">Accessed 2026-12-21.</span></li>
+      <li id="ref-5"><span class="authors">—</span>. <a href="https://www.sui.io/agentpayments">Sui Agent Payments</a>. <span class="venue">Sui Foundation, 2026</span>. <span class="accessed">Accessed 2026-12-21.</span></li>
+      <li id="ref-6"><span class="authors">—</span>. <a href="https://coinfomania.com/sui-launches-ai-agent-payments-in-public-beta-on-mainnet/">Sui Launches AI Agent Payments in Public Beta on Mainnet</a>. <span class="venue">Coinfomania, 2026</span>. <span class="accessed">Accessed 2026-12-21.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-21. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
