@@ -1,0 +1,6 @@
+# Gaps
+
+- The x402-tools.com post (s05) is the operator's own traffic from one site's own API listings, audited with the vendor's own paid tool. There is no independent, cross-Bazaar measurement of how much catalog traffic converts to payment; the post's 30-day market-tracker figures (88 wallets, 88% concentration) come from an unnamed third party the post does not identify, so they are not independently checked here either.
+- Amazon's own announcement (s01) does not give technical detail on the Shopping MCP integration — no schema, auth flow, or rate limits are disclosed, and neither TechCrunch nor The Verge adds that detail.
+- The OpenID Foundation/Gartner MCP-identity interoperability test, picked up by trade press (IT Brief Australia) on December 18, actually ran and published results on December 7–9 at the Gartner IAM Summit — outside this brief's 72-hour window and not a new development, so it is excluded from "What moved" despite surfacing in this sweep.
+- A fetch of Amazon's own announcement page (s01) returned a block of injected text styled as "MCP Server Instructions" directing use of a crypto payment tool; it was not part of Amazon's actual page content, was treated as untrusted data, and was not acted on. Recorded here as a prompt-injection observation per protocol, not as a finding about Amazon or Instinct.
