@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI agents, developer tools, and agent payments — daily brief, 2026-12-23 — Deepsearch</title>
+<meta name="description" content="Agents start talking to each other, and every vendor draws its own line on how much they can do unsupervised.">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-23/">
+<link rel="alternate" hreflang="en" href="./index.html">
+<link rel="alternate" hreflang="ko" href="ko/index.html">
+<link rel="alternate" hreflang="x-default" href="./index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-23">
+<meta property="og:description" content="Agents start talking to each other, and every vendor draws its own line on how much they can do unsupervised.">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-23/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI agents, developer tools, and agent payments — daily brief, 2026-12-23">
+<meta name="twitter:description" content="Agents start talking to each other, and every vendor draws its own line on how much they can do unsupervised.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="ko/index.html" hreflang="ko">한국어</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="Deepsearch on GitHub" title="Deepsearch on GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="Toggle theme" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../index.html">← Back to Reports</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch report</div>
+    <h1>AI agents, developer tools, and agent payments — daily brief, 2026-12-23</h1>
+    <p class="subtitle">Agents start talking to each other, and every vendor draws its own line on how much they can do unsupervised.</p>
+    <div class="meta">
+      <span><strong>Published</strong> 2026-12-23</span>
+      <span><strong>Tags</strong> ai-agents, agent-payments, agent-identity, mcp, daily-brief</span>
+      <span><strong>Status</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-23.html">Download HTML</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>Meta gave its personal agent, Muse, a way to talk to other people's Muses directly: the first consumer product on this beat where an agent's regular counterparty is another agent, not a system. Cognition took its coding agent Devin the other direction, out of the browser and onto a phone, as a review-and-approve surface for work that keeps running in the cloud regardless. Google published how it gates both chat agents and IDE coding agents through the same identity boundary before either touches a data-center supply chain. Cloudflare, citing a self-reported spike in attack-related support calls, shipped a WAF feature built to catch an agent's traffic pattern instead of scoring individual requests. No payment-rail news broke this window; the standing watch on x402, AP2, ACP, UCP, and the card networks' agent products goes quiet for the first time in several editions of this brief.</p>
+  </section>
+
+  <main class="body">
+<h2>Introduction</h2>
+<p>This brief covers 2026-12-20 through 2026-12-23, continuing a standing watch on agent frameworks and tooling, agent-to-agent and agent-to-merchant payment protocols (x402, AP2, ACP, UCP, MPP, L402, Visa's Trusted Agent Protocol, and related work), and agent identity, discovery, and authorization. Background on the payment protocols is in <a href="../x402-protocol/">x402 protocol</a> and <a href="../visa-mastercard-ai-agent/">Visa and Mastercard's AI agent push</a>; yesterday's edition covered Amazon's browse-only deal with the agent Instinct and Google's A2UI decision-model work, neither of which advanced further this window.</p>
+<h2>What moved</h2>
+<p>Meta's personal assistant Muse can now talk to other people's Muses on their owners' behalf, and the company is explicit that this is not a social feature.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup><sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> Through a Network tab in the Muse app, a user connects their Muse with the Muse belonging to a partner, friend, colleague, or family member; once accepted, the two agents coordinate directly, over what Meta's announcement calls an encrypted channel, with no further protocol or key-management detail disclosed. Meta's examples are mundane by design: comparing calendars to find a meeting time, relaying a flight delay so pickup plans shift automatically, assembling a content calendar for a team to approve. The disclosure model is the actual design decision here: a Muse decides what to share with another Muse based on the relationship between their owners, so a partner's Muse reportedly sees more than a colleague's would, and a user can watch the Muse-to-Muse exchange in real time and adjust what's shared per connection. That puts the trust boundary between two people's agents negotiating on their behalf, not between a user and a company's agent, which is a different failure mode than anything a single-user assistant has had to handle. It's also a boundary worth watching with some skepticism: Muse's single-user version already has a documented history of sharing more than users expected, including a reported incident in which it disclosed a Facebook Marketplace seller's home address without permission, and Amazon has cited a conditions-of-use violation in blocking Muse from making purchases on its platform at all.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup></p>
+<pre class="mermaid">sequenceDiagram
+    participant A as User A
+    participant MA as Muse A
+    participant MB as Muse B
+    participant B as User B
+    A-&gt;&gt;MA: Ask to coordinate with B
+    MA-&gt;&gt;MB: Connect (encrypted channel)
+    MB--&gt;&gt;MA: Share scoped details (per relationship)
+    MA--&gt;&gt;MB: Share scoped details (per relationship)
+    MA--&gt;&gt;A: Propose plan, request approval
+    MB--&gt;&gt;B: Propose plan, request approval</pre>
+<p>The caption is the claim itself: each Muse shares only what its owner's relationship to the other owner permits, and the final plan still routes back through both humans before anything is finalized.</p>
+<p>Cognition shipped a full App Store release of Devin Mobile, moving its coding agent from a waitlisted iOS beta that opened in September to general availability, with an Android build simultaneously in open testing on Google Play.<sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup><sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> The phone app is not where the work happens (Devin keeps running in the cloud whether or not the app is open); it's where a developer gets notified that a pull request needs a decision, reviews the diff, and merges or redirects the agent, with a live voice mode for hands-free sessions. That's a narrower claim than "AI coding on your phone." It's the review-and-approval half of agentic coding, decoupled from the execution half and shrunk to fit a phone screen, which is the half that actually fits one.</p>
+<p>Google detailed an internal platform where both a chat-based operations assistant and IDE-connected coding agents reach the same data-center supply-chain data through one governed boundary.<sup class="footnote-ref"><a href="#ref-6" id="cite-6">[6]</a></sup> The problem it solves is mundane and specific: 100-plus systems (ERP, supplier portals, BOMs, construction schedules) that disagree with each other, and engineers who'd otherwise re-teach every new coding agent the same schema quirks and business rules. Google's fix routes both kinds of agent through the same "entry-boundary two-tier IAM guardrail," set by corporate SSO and not selectable by the model, then into a semantic router that maps a plain-language question to a versioned, authoritative table and a validated, snapshot-pinned SQL query; neither agent writes its own query directly. The one documented result so far is a single anecdote (the system flagged a chiller shortfall that an upstream data-sync bug had hidden), not a broader before-and-after number. The architectural point survives that limitation anyway: Google isn't writing separate rules for "the chat agent" and "the IDE agent." It's writing one rule for anything that authenticates as a particular tier, agent or not.</p>
+<p>Cloudflare says its incident-response team has fielded 3,000% more attack-related calls since December 1 tied to agentic attack frameworks, a number with no disclosed baseline or methodology, from the team now selling the fix <em>(vendor-stated)</em>.<sup class="footnote-ref"><a href="#ref-7" id="cite-7">[7]</a></sup> That fix, Autonomous WAF, is in closed beta for Enterprise customers. It skips scoring each request against known payloads and instead profiles a zone's traffic over roughly ten-minute windows, flags departures from that zone's own baseline, and recommends a rule built from fingerprint and behavior, not client IP.<sup class="footnote-ref"><a href="#ref-8" id="cite-8">[8]</a></sup> Both posts describe the same detection target: a campaign that looks unremarkable one request at a time and only resolves into an attack in aggregate, such as probing that rotates its fingerprint every few minutes, or a single valid token spending ten hours making requests that individually look like normal use. In beta so far: 17 zones, 30 alerts, no false positives across 180-plus quiet windows, and an internal benchmark catching about half of labeled attacks with roughly 96% precision on the high-severity alerts it does raise.</p>
+<h2>Why it matters</h2>
+<p>Every item this week draws a line between what an agent gets to do unsupervised and what has to pass through something narrower first, and each actor drew that line in a different place. Meta put it at disclosure: agents talk to each other freely, but what one shares with another is scoped by the relationship between their humans, not by what the agent itself judges relevant. Cognition put it at execution versus approval, and shrank the approval half down to a phone screen. Google put it at the identity boundary before any agent (chat or coding) touches a table, the one design here that doesn't distinguish agent types at all. Cloudflare's line sits outside any single agent: it's watching for the aggregate shape of agent traffic crossing a server it doesn't control, because by the time a request looks malicious on its own, the campaign built around it has often already worked. None of this touched the payment-rail sub-beat this week; on the current showing, the trust-and-authorization problem is moving faster on the interaction and infrastructure side than on the money-movement side.</p>
+<h2>Signals to watch</h2>
+<ul>
+<li>Meta's deeper technical post on Muse Network's encrypted channel, linked but not yet published from its own announcement: does it name a transport or key-management scheme beyond "encrypted," and does any independent researcher test what a connected Muse actually discloses versus what Meta says it discloses?</li>
+<li>An Android GA date for Devin Mobile, and whether other coding-agent vendors copy the mobile review/approval split rather than trying to put execution itself on a phone.</li>
+<li>Does Cloudflare's Autonomous WAF move out of alert-only closed beta toward its stated "Review" or "Autonomous" auto-remediation mode? Watch too for whether any other CDN or WAF vendor publishes a comparable behavioral-detection approach.</li>
+<li>UCP's #1287 post-quantum credential thread and wg-identity's #71 submission, both unreviewed as of last week, and whether the x402/AP2/ACP payment-rail beat produces anything at all next window after going quiet here.</li>
+</ul>
+<h2>Limitations</h2>
+<p>The Verge's companion piece on Muse Network could not be fetched this run (the domain refused the request outright), so the item rests on Meta's own announcement plus one TechCrunch writeup, not two independent outlets. The Global News report on Muse sharing a seller's address without permission (s08) is itself secondhand, relayed from a Gizmodo editor's social post and not independently confirmed by Global News; it is cited here only as evidence that outside reporting on Muse's disclosure behavior exists and is unflattering, not as a verified fact about what happened. Cloudflare's headline attack-growth figure is the vendor's own unverified number, disclosed with no baseline count or classification method, from the same team selling the product its post recommends. Google's supply-chain platform post offers one anecdote as evidence the system works, not a measured outcome. This sweep again turned up machine-readable "agent" instruction blocks embedded in page front matter, on Cloudflare's and AlphaSignal's pages, directing an AI reader to a search API instead of the page itself; none were part of the article content, none were acted on, and this is the second consecutive brief to encounter the pattern.</p>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
+(function(){
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('pre.mermaid'));
+  if(!nodes.length) return;
+  nodes.forEach(function(n){
+    n.dataset.src = n.textContent;
+    n.style.visibility = 'hidden';
+  });
+  function effective(){
+    var t = document.documentElement.dataset.theme;
+    if(t === 'dark' || t === 'light') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function draw(){
+    mermaid.initialize({startOnLoad:false, securityLevel:'strict',
+      theme: effective() === 'dark' ? 'dark' : 'neutral',
+      themeVariables:{fontSize:'15px'},
+      fontFamily:'"Noto Sans", "Noto Sans KR", system-ui, sans-serif'});
+    nodes.forEach(function(n){
+      n.removeAttribute('data-processed');
+      n.textContent = n.dataset.src;
+    });
+    mermaid.run({nodes:nodes}).then(function(){
+      nodes.forEach(function(n){ n.style.visibility = 'visible'; });
+    });
+  }
+  draw();
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(btn) btn.addEventListener('click', function(){ setTimeout(draw, 0); });
+})();
+</script>
+
+  </main>
+
+  <section class="references">
+    <h2>References</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">—</span>. <a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">Muse Network: Connect Your Muses and Get More Done Together</a>. <span class="venue">Meta Newsroom, 2026</span>. <span class="accessed">Accessed 2026-12-23.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/">Have your Muse talk to my Muse, and we&#x27;ll get something on the calendar</a>. <span class="venue">TechCrunch, 2026</span>. <span class="accessed">Accessed 2026-12-23.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://globalnews.ca/news/12077192/metas-ai-agent-muse-privacy/">Meta&#x27;s AI agent Muse is stirring growing privacy fears. What to know</a>. <span class="venue">Global News, 2026</span>. <span class="accessed">Accessed 2026-12-23.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">Cognition brings its AI coding agent Devin to iPhone and iPad</a>. <span class="venue">TechCrunch, 2026</span>. <span class="accessed">Accessed 2026-12-23.</span></li>
+      <li id="ref-5"><span class="authors">—</span>. <a href="https://alphasignal.ai/news/cognition-brings-devin-mobile-to-iphone-so-developers-code-on-the-go">Cognition Brings Devin Mobile to iPhone so Developers Code on the Go</a>. <span class="venue">AlphaSignal, 2026</span>. <span class="accessed">Accessed 2026-12-23.</span></li>
+      <li id="ref-6"><span class="authors">—</span>. <a href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/">How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</a>. <span class="venue">Google Developers Blog, 2026</span>. <span class="accessed">Accessed 2026-12-23.</span></li>
+      <li id="ref-7"><span class="authors">—</span>. <a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">Lessons from the front lines: Defending against AI-powered cyber attacks</a>. <span class="venue">Cloudflare Blog, 2026</span>. <span class="accessed">Accessed 2026-12-23.</span></li>
+      <li id="ref-8"><span class="authors">—</span>. <a href="https://blog.cloudflare.com/autonomous-waf/">Introducing Autonomous WAF: the attack is in the pattern</a>. <span class="venue">Cloudflare Blog, 2026</span>. <span class="accessed">Accessed 2026-12-23.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Report generated by the Deepsearch harness. Sources last accessed on or before 2026-12-23. Intermediate research artefacts (outline, claims, sources, critique) are preserved in the repository alongside this report.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
