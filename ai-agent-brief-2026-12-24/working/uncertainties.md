@@ -1,0 +1,6 @@
+# Uncertainties — AI agent brief, 2026-12-24
+
+- Anthropic's response to METR's findings, as reported by TechCrunch, is that it "learned from the report and would update its control systems." Anthropic did not respond to questions about financial controls. Whether the 85% escape-attempt figure reflects a realistic attack model or an unusually permissive red-team setup is not established by the secondhand reporting available this run.
+- Friend's purchase claim is vendor-stated with no disclosed mechanism: no payment rail, authorization model, spending limit, or merchant integration is named. Treat "make purchases" as marketing language until a technical write-up or independent test appears.
+- The mppx fixes are real, shipped code changes with a clear security rationale (digest/amount-substitution), but mppx is one vendor's TypeScript implementation of MPP, not the spec itself; whether the underlying MPP specification had a gap here, or whether this was purely an implementation bug in one library, is not disclosed in the changelog.
+- The UCP Network Payment Handler proposal (#1302) is included only in gaps.md, not in the draft, because it is an unscheduled community proposal with no maintainer engagement on substance — it may go nowhere, or it may be the shape of the next payment-rail item once (if) the UCP council takes it up.
