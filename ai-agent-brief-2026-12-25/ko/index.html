@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 에이전트, 개발자 도구, 에이전트 결제 — 데일리 브리프, 2026-12-25 — Deepsearch</title>
+<meta name="description" content="투두 앱, 결제 라이브러리, 보안 인수에서 동시에 나타난 &quot;쓰기 전용&quot; 에이전트 접근">
+<link rel="canonical" href="https://code0xff.github.io/reports/ai-agent-brief-2026-12-25/ko/">
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="alternate" hreflang="ko" href="./index.html">
+<link rel="alternate" hreflang="x-default" href="../index.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deepsearch">
+<meta property="og:title" content="AI 에이전트, 개발자 도구, 에이전트 결제 — 데일리 브리프, 2026-12-25">
+<meta property="og:description" content="투두 앱, 결제 라이브러리, 보안 인수에서 동시에 나타난 &quot;쓰기 전용&quot; 에이전트 접근">
+<meta property="og:url" content="https://code0xff.github.io/reports/ai-agent-brief-2026-12-25/ko/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI 에이전트, 개발자 도구, 에이전트 결제 — 데일리 브리프, 2026-12-25">
+<meta name="twitter:description" content="투두 앱, 결제 라이브러리, 보안 인수에서 동시에 나타난 &quot;쓰기 전용&quot; 에이전트 접근">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-header__brand" href="../../ko/index.html">Deepsearch</a>
+  <div class="site-header__controls">
+    <a class="site-header__lang" href="../index.html" hreflang="en">English</a>
+    <a class="site-header__gh" href="https://github.com/code0xff/deepsearch" target="_blank" rel="noopener" aria-label="GitHub에서 Deepsearch 보기" title="GitHub에서 Deepsearch 보기">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.575.106.785-.25.785-.556 0-.274-.01-1.001-.015-1.965-3.196.695-3.87-1.54-3.87-1.54-.523-1.33-1.277-1.684-1.277-1.684-1.044-.713.08-.699.08-.699 1.155.082 1.763 1.186 1.763 1.186 1.026 1.758 2.693 1.25 3.35.956.103-.743.401-1.25.73-1.538-2.553-.29-5.236-1.276-5.236-5.68 0-1.255.448-2.281 1.184-3.085-.119-.29-.513-1.46.112-3.044 0 0 .966-.31 3.165 1.178a11.02 11.02 0 0 1 5.762 0c2.198-1.489 3.163-1.178 3.163-1.178.626 1.584.232 2.754.114 3.044.737.804 1.183 1.83 1.183 3.085 0 4.415-2.687 5.387-5.247 5.671.412.355.78 1.056.78 2.128 0 1.537-.014 2.776-.014 3.154 0 .309.207.668.79.555A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+    </a>
+    <button class="site-header__theme" type="button" aria-label="테마 전환" data-theme-toggle>
+      <svg class="site-header__theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<article class="page">
+  <nav class="report-nav" aria-label="Report navigation">
+    <a class="report-back-link" href="../../ko/index.html">← 리포트 목록</a>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Deepsearch 리포트</div>
+    <h1>AI 에이전트, 개발자 도구, 에이전트 결제 — 데일리 브리프, 2026-12-25</h1>
+    <p class="subtitle">투두 앱, 결제 라이브러리, 보안 인수에서 동시에 나타난 &quot;쓰기 전용&quot; 에이전트 접근</p>
+    <div class="meta">
+      <span><strong>발행일</strong> 2026-12-25</span>
+      <span><strong>태그</strong> —</span>
+      <span><strong>상태</strong> ready</span>
+    </div>
+    <p class="report-download"><a class="report-download-link" href="./index.html" download="ai-agent-brief-2026-12-25.html">HTML 다운로드</a></p>
+  </header>
+
+  <section class="abstract">
+    <h2>초록</h2>
+    <p>이번 구간의 세 소식은 프로토콜 발표가 아니라 같은 분야의 서로 다른 구석에서 나왔다. 인기 투두 앱 Things를 만든 Cultured Code는 MCP(Model Context Protocol) 지원을 두 개의 서버로 나눠 출시했는데, 모바일 에이전트가 접속하는 쪽은 아예 기존 데이터를 읽지 못하고 쓰기만 하도록 설계했다. 어제 다이제스트 매칭 결함을 고친 wevm의 mppx 라이브러리는 하루 만에 같은 Machine Payments Protocol 구현에서 재사용(replay) 및 검증 허점 아홉 건을 추가로 막는 패치를 냈다. 그리고 Palo Alto Networks는 이스라엘 스타트업 Terra Security를 인수하기로 했다. AI 에이전트가 고객사 네트워크를 직접 공격해 보고, 실제 공격자의 에이전트가 찾기 전에 구멍을 메우는 서비스를 파는 회사다. x402, AP2, ACP, UCP, 카드사들의 에이전트 커머스 프로그램에서는 이번 구간에도 보도할 만한 사건이 없었다. 이 하위 분야로는 세 번째 연속 조용한 호다.</p>
+  </section>
+
+  <main class="body">
+<h2>서론</h2>
+<p>이 브리프는 2026-12-22부터 2026-12-25까지를 다루며, 에이전트 프레임워크와 개발자 도구, 에이전트 간·에이전트-가맹점 결제 프로토콜(x402, AP2, ACP, UCP, MPP, L402, Visa의 Trusted Agent Protocol 등), 에이전트 신원·탐색·인가를 계속 추적한다. 결제 프로토콜 배경은 <a href="../mpp-machine-payments-protocol/">MPP — A Documentation-Grounded Technical Analysis</a>와 <a href="../five-attacks-on-x402/">Five Attacks on x402</a>에 있다. 어제 호는 Anthropic 내부 감독에 관한 METR의 조사 결과, mppx 0.24.0의 다이제스트 수정, Friend의 월 999달러 요금제를 다뤘다. mppx를 제외하면 이번 구간에 더 진전된 소식은 없었다.</p>
+<h2>이번 구간의 소식</h2>
+<p>오랫동안 에이전트와 접점이 없던 Mac·iOS 투두 앱 Things가 12월 24일 MCP 지원을 베타로 출시했다.<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> 이번 출시에서 눈에 띄는 것은 분리 방식 자체다. 로컬 서버는 사용자의 Mac에서 돌며 연결된 AI 앱에 할 일 데이터의 전체 읽기·쓰기 권한을 준다. 반면 ChatGPT, Claude, Grok, ChatGPT의 Dot 같은 모바일 에이전트가 접속하는 클라우드 서버는 Cultured Code의 표현대로 "사용자의 Things 데이터를 읽을 수 없다. 오직 할 일 목록이나 프로젝트를 만들고 편집하며 데이터를 입력할 수만 있다."<sup class="footnote-ref"><a href="#ref-1" id="cite-1">[1]</a></sup> 설정에는 Things 3.26과 Cultured Code 자체 안내 페이지의 짧은 페어링 절차가 필요하다.<sup class="footnote-ref"><a href="#ref-2" id="cite-2">[2]</a></sup> 프로토콜 자체가 바뀐 것은 아니다. MCP는 이미 범위가 제한된 도구 접근을 지원한다. 새로운 점은 대부분의 서드파티 연동이 여전히 기본값으로 쓰는 전체 허용형 API 접근 대신, 주류 소비자 앱이 원격 에이전트에게 기본값으로 쓰기 권한만 주기로 선택했다는 것이다.</p>
+<p>wevm은 12월 24일 mppx 0.24.1을 냈다. 결제할 요청 본문과 다이제스트가 어긋날 수 있던 결함을 고친 0.24.0 바로 다음날이다.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup><sup class="footnote-ref"><a href="#ref-4" id="cite-4">[4]</a></sup> 새 릴리스의 패치 노트에는 아홉 건의 추가 수정이 실려 있고 대부분 결제 검증과 재사용 방지에 관한 것이다. 서버는 이제 Challenge의 <code>currency</code>와 <code>recipient</code> 주소를 대소문자 구분 없이 비교하고, 브로드캐스트 결과를 알 수 없는 Tempo 결제 서버는 500 대신 재시도 가능한 402를 돌려준다. 가장 핵심적인 수정은 따로 있다. 서버가 자신이 브로드캐스트하기도 전에 이미 온체인에 기록된 전송에 대한 거래 Credential을 받으면, 해당 Challenge와 거래에 대한 자체 브로드캐스트 기록을 갖고 있지 않은 한 그 Credential을 재사용으로 간주해 거부한다.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup> 함께 들어간 수정은 공유 결제 메모(memo)에 대한 재사용 클레임 창이 만료되던 문제를 막아, 이전 Challenge가 이미 소비한 전송을 나중 Challenge가 다시 받아들이던 경우를 닫았다.<sup class="footnote-ref"><a href="#ref-3" id="cite-3">[3]</a></sup></p>
+<pre class="mermaid">sequenceDiagram
+    participant U as 사용자 지갑
+    participant S as Tempo 결제 서버
+
+    Note over U,S: 0.24.1 이전
+    U-&gt;&gt;S: 전송을 직접 브로드캐스트 (서버는 아직 브로드캐스트 안 함)
+    U-&gt;&gt;S: 해당 전송에 대한 Credential 제시
+    S--&gt;&gt;U: 정산 — 서버는 자신이 보낸 적 없다는 기록이 없음
+
+    Note over U,S: mppx 0.24.1
+    U-&gt;&gt;S: 전송을 직접 브로드캐스트
+    U-&gt;&gt;S: 해당 전송에 대한 Credential 제시
+    S-&gt;&gt;S: 이 Challenge에 대한 자체 브로드캐스트 기록 확인
+    S--&gt;&gt;U: 일치하는 기록 없음 — 재사용으로 거부</pre>
+<p>이 그림이 담은 주장은 이렇다. 누가 브로드캐스트했는지와 무관하게 온체인 전송과 일치하기만 하면 아무 Credential이나 정산하는 서버는 "우리가 청구한 것을 결제자가 정산했다"와 "결제자가 우연히 일치하는 무언가를 정산했다"를 구분하지 못한다. 0.24.1은 서버 자신의 브로드캐스트 기록만을 자신이 결제받았다는 증거로 인정하도록 바꿨다.</p>
+<p>어제 소식과 마찬가지로 이는 MPP 명세가 아니라 TypeScript 구현 하나가 성숙해 가는 과정이다. 다만 24시간 안에 같은 영역에서 아홉 건을 더 고친 두 번째 릴리스가 나왔다는 사실은, "클라이언트와 서버가 무엇에 대해 결제했는지 합의한다"는 첫 번째 시도가 패치 한 번으로 끝나지 않았음을 보여준다.</p>
+<p>Palo Alto Networks는 12월 23일 Terra Security 인수를 발표했다. 이 이스라엘 스타트업의 제품은 사람과 AI 에이전트로 이뤄진 레드팀이 고객사 자신의 네트워크와 웹 앱을 직접 공격해, 다른 누군가가 찾기 전에 뚫릴 수 있는 지점을 찾아낸다.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> 두 회사 모두 거래 조건을 공개하지 않았고, Calcalist는 약 5억 5천만 달러로 보도했지만 TechCrunch는 이를 인용할 뿐 독자적으로 확인하지는 않았다 <em>(unverified — single source)</em>. CEO Nikesh Arora는 이번 인수를 특정 위협 모델을 선점하는 조치로 설명하며, Terra가 "AI 공격자들이 무기화하기 전에 악용 가능한 취약점을 찾아 고치도록" 돕는다고 말했다.<sup class="footnote-ref"><a href="#ref-5" id="cite-5">[5]</a></sup> 이번 구간의 다른 두 소식과 Terra가 다른 지점은 에이전트가 누구를 위해 일하는가다. Things와 mppx의 에이전트는 사용자나 결제자를 대신해 움직이지만, Terra의 에이전트는 방어자를 위해 방어자 자신의 시스템을 일부러 공격한다.</p>
+<h2>왜 중요한가</h2>
+<p>세 소식을 나란히 놓고 보면 같은 설계 선택이 서로 다른 규모에서 반복해서 나타난다. Things는 원격 에이전트에게 쓰기 권한만 주고 읽기 권한은 아예 주지 않기로 했다. mppx의 수정들은 거의 전부, 서버가 자체적으로 검증할 수 없는 주장을 받아들이지 않도록 만드는 데 초점이 맞춰져 있다. Terra의 사업 모델은, 공격자의 에이전트가 같은 구멍을 찾기 전에, 에이전트의 접근 범위가 검증 범위를 넘어서는 지점을 찾는 가장 빠른 방법이 또 다른 에이전트를 일부러 그 지점에 투입하는 것이라는 데 있다. 이 중 어느 것도 표준화 기구의 결정이 아니다. 세 회사가 각자 독립적으로, 에이전트의 접근 범위는 같은 역할의 사람보다 더 좁고 더 검증 가능해야 한다는 같은 직감에 도달했을 뿐이다. 이 분야의 결제 레일 표준화 작업(x402, AP2, ACP, UCP)은 바로 그 직감을 공식 규칙으로 만들려 하고 있지만, 세 번째 구간 연속으로 날짜를 짚을 만한 성과를 내놓지 못했다.</p>
+<h2>지켜볼 신호</h2>
+<ul>
+<li>다른 주류 소비자 앱이 Things의 쓰기 전용 클라우드 서버 방식을 따라갈 것인가, 아니면 이번이 예외로 남을 것인가.</li>
+<li>mppx가 같은 영역에서 세 번째 패치를 내야 한다면, 0.24.1은 재사용 방지 허점을 실제로 닫지 못한 것이다.</li>
+<li>Palo Alto Networks의 Terra Security 인수 가격 공개 여부, 그리고 2027년 1분기 중 다른 플랫폼 보안 업체의 유사 인수.</li>
+<li>결제 레일 하위 분야(x402, AP2, ACP, UCP, 카드사)가 다음 구간에도 조용하다면 이 브리프 들어 가장 긴 공백이 된다.</li>
+</ul>
+<h2>한계</h2>
+<p>Things의 접근 분리 설계는 Cultured Code 자체 안내 페이지와 이를 보도한 TechCrunch 기사로만 확인되며, 두 MCP 서버 중 어느 쪽도 독립적인 보안 검토를 받지 않았고 이 브리프도 직접 테스트하지 않았다. mppx 체인지로그는 벤더 자신의 설명이지 독립적으로 재현된 결과가 아니며, 릴리스 페이지에는 "24 Dec"라고만 적혀 있어 연도는 페이지 하단의 저작권 표기에서 2026년으로 추정했다. Terra Security의 인수 가격은 양사의 공식 발표가 아니라 Calcalist 한 매체의 보도를 TechCrunch가 인용한 것에 근거한다. Visa, Mastercard, Stripe, x402 Foundation, AP2/FIDO 거버넌스, UCP를 직접 검색했지만 2026-12-22부터 2026-12-25 사이에 해당하는 소식은 찾지 못했다. 이 하위 분야의 침묵은 실제로 아무 일도 없었다는 확인이 아니라 이번 브리프의 검색 범위에 따른 결과다.</p>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
+(function(){
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('pre.mermaid'));
+  if(!nodes.length) return;
+  nodes.forEach(function(n){
+    n.dataset.src = n.textContent;
+    n.style.visibility = 'hidden';
+  });
+  function effective(){
+    var t = document.documentElement.dataset.theme;
+    if(t === 'dark' || t === 'light') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function draw(){
+    mermaid.initialize({startOnLoad:false, securityLevel:'strict',
+      theme: effective() === 'dark' ? 'dark' : 'neutral',
+      themeVariables:{fontSize:'15px'},
+      fontFamily:'"Noto Sans", "Noto Sans KR", system-ui, sans-serif'});
+    nodes.forEach(function(n){
+      n.removeAttribute('data-processed');
+      n.textContent = n.dataset.src;
+    });
+    mermaid.run({nodes:nodes}).then(function(){
+      nodes.forEach(function(n){ n.style.visibility = 'visible'; });
+    });
+  }
+  draw();
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(btn) btn.addEventListener('click', function(){ setTimeout(draw, 0); });
+})();
+</script>
+
+  </main>
+
+  <section class="references">
+    <h2>참고문헌</h2>
+    <ol>
+      <li id="ref-1"><span class="authors">Sarah Perez</span>. <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">Popular to-do app Things now works with ChatGPT and Claude</a>. <span class="venue">TechCrunch, 2026</span>. <span class="accessed">접근일 2026-12-25.</span></li>
+      <li id="ref-2"><span class="authors">—</span>. <a href="https://culturedcode.com/things/help/mcp/">Things MCP setup</a>. <span class="venue">Cultured Code, 2026</span>. <span class="accessed">접근일 2026-12-25.</span></li>
+      <li id="ref-3"><span class="authors">—</span>. <a href="https://github.com/wevm/mppx/releases/tag/mppx@0.24.1">mppx@0.24.1</a>. <span class="venue">wevm/mppx GitHub releases, 2026</span>. <span class="accessed">접근일 2026-12-25.</span></li>
+      <li id="ref-4"><span class="authors">—</span>. <a href="https://github.com/wevm/mppx/releases/tag/mppx@0.24.0">mppx@0.24.0</a>. <span class="venue">wevm/mppx GitHub releases, 2026</span>. <span class="accessed">접근일 2026-12-25.</span></li>
+      <li id="ref-5"><span class="authors">Zack Whittaker</span>. <a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/">Palo Alto Networks to acquire Terra Security to tackle AI security threats</a>. <span class="venue">TechCrunch, 2026</span>. <span class="accessed">접근일 2026-12-25.</span></li>
+    </ol>
+  </section>
+
+  <footer class="report-footer-note">
+    <p>Deepsearch 하네스로 생성된 리포트. 모든 출처는 2026-12-25 또는 그 이전에 확인되었습니다. 중간 산출물(아웃라인, 주장, 출처, 비평)은 이 리포트와 함께 저장소에 보존됩니다.</p>
+  </footer>
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<script>
+(function(){
+  var btn = document.querySelector('[data-theme-toggle]');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var cur = document.documentElement.dataset.theme;
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
