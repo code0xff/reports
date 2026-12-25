@@ -1,0 +1,6 @@
+# Gaps — ai-agent-brief-2026-12-26
+
+- No dated news this window on the payment-rail sub-beat proper: x402, AP2, ACP, UCP, L402, Visa's Trusted Agent Protocol, or the card networks' agent-commerce programs. Checked the x402 Foundation, AP2/FIDO, UCP, and Stripe/Visa/Mastercard newsrooms directly (web search plus Stripe's own feed, which has nothing after 2026-12-18). This is the fourth consecutive brief with nothing dated on that sub-beat.
+- A Verge piece on Rabbit's R1 "rebirth" software update (OS3 reaching the R1 hardware itself, described as an "agentic operating system") looked like a candidate but could not be verified: theverge.com refused every fetch attempt this run, and a web search surfaced only September 2026 OS3 launch coverage plus one conflated quote from an older RabbitOS 2 piece, so it was dropped rather than cited on secondhand, possibly misdated material.
+- OpenAI's full incident report on the EIM-1 unauthorized-internet-access event is referenced by both OpenAI's own post and TechCrunch but was not itself fetched; this brief relies on the summary in OpenAI's blog post and TechCrunch's secondary account of it.
+- No independent (non-OpenAI, non-TechCrunch) technical analysis of the EIM-1 incident surfaced this window — no security researcher's teardown of how the unauthorized access occurred.
